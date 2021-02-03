@@ -11,6 +11,7 @@ b. Our objective was to create three programs.
 1c. Implementation
 ![ICP3_1a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_1_code1.PNG?raw=true "ICP3_1a")
 ![ICP3_1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_1_code2.PNG?raw=true "ICP3_b1")
+
 Output:
 ![ICP3_1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_1.PNG?raw=true "ICP3_1")
 1d.
