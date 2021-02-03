@@ -32,7 +32,7 @@ Output: The program prints the page's title: print and outputs the links to [web
 
 2d.
 
-2e. After looking further into the possibilities of web-scrapping, I feel like our program just scratches the surface of the use of the requests library and Beautiful Soup. Even so, I learned how to use the 'request.get' method to pull data from websites and how to parse that data with Beautiful Soup. The biggest challenge I faced in this assignment, was in formatting the extracted links. Wiki pages use a lot of internal links and citations as well as a top page anchor; all of these are collected using Soup's find_all('a') method. I included some logic in the program to format the links so they were all functional outside of the website and excluded the top anchor from the outputted file. 
+2e. After looking further into the possibilities of web-scrapping, I feel like our program just scratches the surface of the use of the requests library and Beautiful Soup. Even so, I learned how to use the 'request.get' method to pull data from websites and how to parse that data with Beautiful Soup. The biggest challenge I faced in this assignment, was in formatting the extracted links. Wiki pages use a lot of internal links and citations as well as a top page anchor; all of these are collected using Soup's find_all('a') method. I chose to format the links so they were all functional outside of the website and excluded the top anchor from the outputted file. 
 ***
 3b. The objective for our third program was to use the Numpy library to create a vector of size 20 with random float values between 1 and 20. That vector was then to be reshaped into a 4 by 5 array and replace the maximum values of each row with zero without using a loop.
 
