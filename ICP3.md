@@ -8,7 +8,7 @@ b. Our objective was to create three programs:
 
 1b. The first program objective was to write a program that created a class 'Employee' and a class 'Fulltime Employee' that inherited the properties of 'Employee'. A data member was created to count the total number of instances of 'Employee'. Constructors that initialized name, family, salary, and department created for the Employee class. Additionally, a function to average the salary of all Employees was created. Instances were to be created for both classes and have their member functions called. 
 
-1c. Implementation
+1c. Implementation: I created an Employee class and class variables to see to track the number of employees and their combined salaries. Then I created and initialized the class's constructors. Next, I made methods to calculate the average salary and print object constructor values. I created the FulltimeEmployee class which inherits Employee's properties and initialized its inherited constructors. Finally, I created objects for both classes and called their member functions.
 ![ICP3_1a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_1_code1.PNG?raw=true "ICP3_1a")
 ![ICP3_1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_1_code2.PNG?raw=true "ICP3_b1")
 
@@ -23,7 +23,7 @@ Output: the program prints out both instances' constructor values and the averag
 ***
 2b. The objective of the second program was to create a web scrapping program that extracted all the links from the Deep Learning wiki page and outputted them to a file. Additionally, the program would print the page's title.
 
-2c. Implementation:
+2c. Implementation: After importing the requisite libraries, I used requests.get to pull the data from the specified wiki page. I open a text file 'webscrape.txt' to append to. Next, I parse the requests data using BeautifulSoup as HTML. Then I complete the first objective of the program: printing this title. I then loop through the 'a' elements getting all the 'href' elements as strings. The program appends the internal links, the #cite references and removes the top anchor using some if/else logic. In each cycle, the link is written to the 'webscrape' textfile. 
 ![ICP3_2a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_2_code1.PNG?raw=true "ICP3_2a")
 Output: The program prints the page's title: print and outputs the links to [webscrape.txt](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/source/webscrape.txt)
 ***
