@@ -22,6 +22,7 @@ Output:
 1e. This was an insightful introduction to classes and parameterized constructors. I learned how to define classes and create objects. Additionally, I understand how class variables function and how to call member functions. I didn't find this program that challenging once I understood how to define classes and constructors. 
 ***
 2b. The objective of the second program was to create a web scrapping program that extracted all the links from the Deep Learning wiki page and outputted them to a file. Additionally, the program would print the page's title.
+
 2c. Implementation:
 ![ICP3_2a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_2_code1.PNG?raw=true "ICP3_2a")
 Output:
