@@ -25,17 +25,22 @@ Output: the program prints out both instances' constructor values and the averag
 
 2c. Implementation:
 ![ICP3_2a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_2_code1.PNG?raw=true "ICP3_2a")
-Output: The program prints the page's title: print(soup.title.string) and outputs the links to [webscrape.txt](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/source/webscrape.txt)
+Output: The program prints the page's title: print and outputs the links to [webscrape.txt](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/source/webscrape.txt)
 ***
 ![ICP3_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_2.PNG?raw=true "ICP3_2")
 ***
 
 2d.
 2e. After looking further into the possibilities of web-scrapping, I feel like our program just scratches the surface of the use of the requests library and Beautiful Soup. Even so, I learned how to use the 'request.get' method to pull data from websites and how to parse that data with Beautiful Soup. The biggest challenge I faced in this assignment, was in formatting the extracted links. Wiki pages use a lot of internal links and citations as well as a top page anchor; all of these are collected using Soup's find_all('a') method. I included some logic in the program to format the links so they were all functional outside of the website and excluded the top anchor from the outputted file. 
-2i. 
-2ii.
+***
+3b. The objective for our third program was to use the Numpy library to create a vector of size 20 with random float values between 1 and 20. That vector was then to be reshaped into a 4 by 5 array and replace the maximum values of each row with zero without using a loop.
 
-3c. 
+3c. Implementation: I created the vector of random floats using the np.random.uniform method and reshaped it to a 4,5 array with '.reshape' in a single line. I then used np.max to find the maximum values in each row. Next, I utilized np.in1d to create a 4 by 5 array of True False comparing the initial array and the max value array. Finally, I create a new array with the maximum values replaced with zero by using np.where. It uses the 'true/false' array as the condition to determine which values of the initial array to replace with zero.
+![ICP3_3a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_3_code1.PNG?raw=true "ICP3_3a")
+***
+![ICP3_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_3.PNG?raw=true "ICP3_3")
+
+
 
 3d.
 3e. 
