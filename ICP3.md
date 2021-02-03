@@ -4,7 +4,7 @@ Scott McElfresh
 
 a. ICP 3 was about the utilization of classes, web-scraping via the requests library with Beautiful-Soup, and Numpy. 
 
-b. Our objective was to create three programs. 
+b. Our objective was to create three programs:
 
 1b. The first program objective was to write a program that created a class 'Employee' and a class 'Fulltime Employee' that inherited the properties of 'Employee'. A data member was created to count the total number of instances of 'Employee'. Constructors that initialized name, family, salary, and department created for the Employee class. Additionally, a function to average the salary of all Employees was created. Instances were to be created for both classes and have their member functions called. 
 
@@ -31,6 +31,7 @@ Output: The program prints the page's title: print and outputs the links to [web
 ***
 
 2d.
+
 2e. After looking further into the possibilities of web-scrapping, I feel like our program just scratches the surface of the use of the requests library and Beautiful Soup. Even so, I learned how to use the 'request.get' method to pull data from websites and how to parse that data with Beautiful Soup. The biggest challenge I faced in this assignment, was in formatting the extracted links. Wiki pages use a lot of internal links and citations as well as a top page anchor; all of these are collected using Soup's find_all('a') method. I included some logic in the program to format the links so they were all functional outside of the website and excluded the top anchor from the outputted file. 
 ***
 3b. The objective for our third program was to use the Numpy library to create a vector of size 20 with random float values between 1 and 20. That vector was then to be reshaped into a 4 by 5 array and replace the maximum values of each row with zero without using a loop.
@@ -40,21 +41,10 @@ Output: The program prints the page's title: print and outputs the links to [web
 ***
 ![ICP3_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_3.PNG?raw=true "ICP3_3")
 
-
-
 3d.
-3e. 
-3i. 
-3ii.
 
-c.Design/ implementation(include screenshots with explanations)
-d.Video link 
-e.Conclusion 
-i.What you have learned from the ICP
-ii.What the challenges you have faced
+3e. Numpy looks to be an incredibly powerful library with the capability to easily manipulate data. I learned who to generate vectors, reshape them into arrays, create zero-filled arrays, before some evaluations and conditional evaluations on data (min, max, greater than, etc.), and how to manipulate the data within arrays. Creating this program challenged me the most out of all the IPC programs (I thought it would be the easiest). The biggest issue I ran into was figuring out how to compare values in my arrays. Finding the max values was easy but I couldn't figure out how to compare the two arrays directly with np.where. My max value array was a different size than the initial array - this yielded other errors when trying to compare them directly with Numpy. Finding np.in1d in the documentation was key for my solution.
 
-#### Video link:
-https://youtu.be/-dIo0OQpJLs
 
 
 
