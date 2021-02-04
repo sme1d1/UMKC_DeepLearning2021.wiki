@@ -30,7 +30,7 @@ Output: The program prints the page's title: print and outputs the links to [web
 ![ICP3_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_2.PNG?raw=true "ICP3_2")
 ***
 
-2d.
+2d.[Video Link](https://youtu.be/NlqbtdXFRgw)
 
 2e. After looking further into the possibilities of web-scrapping, I feel like our program just scratches the surface of the use of the requests library and Beautiful Soup. Even so, I learned how to use the 'request.get' method to pull data from websites and how to parse that data with Beautiful Soup. The biggest challenge I faced in this assignment, was in formatting the extracted links. Wiki pages use a lot of internal links and citations as well as a top page anchor; all of these are collected using Soup's find_all('a') method. I chose to format the links so they were all functional outside of the website and excluded the top anchor from the outputted file. 
 ***
@@ -41,7 +41,7 @@ Output: The program prints the page's title: print and outputs the links to [web
 ***
 ![ICP3_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_3.PNG?raw=true "ICP3_3")
 
-3d.
+3d.[Video Link](https://youtu.be/MtyEnDyW7Nc)
 
 3e. Numpy looks to be an incredibly powerful library with the capability to easily manipulate data. I learned who to generate vectors, reshape them into arrays, create zero-filled arrays, before some evaluations and conditional evaluations on data (min, max, greater than, etc.), and how to manipulate the data within arrays. Creating this program challenged me the most out of all the IPC programs (I thought it would be the easiest). The biggest issue I ran into was figuring out how to compare values in my arrays. Finding the max values was easy but I couldn't figure out how to compare the two arrays directly with np.where. My max value array was a different size than the initial array - this yielded other errors when trying to compare them directly with Numpy. Finding np.in1d in the documentation was key for my solution.
 
