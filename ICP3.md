@@ -17,7 +17,7 @@ Output: the program prints out both instances' constructor values and the averag
 ![ICP3_1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_1.PNG?raw=true "ICP3_1")
 
 ***
-1d.
+1d. [Video Link](https://youtu.be/GljXR16Nl3U)
 
 1e. This was an insightful introduction to classes and parameterized constructors. I learned how to define classes and create objects. Additionally, I understand how class variables function and how to call member functions. I didn't find this program that challenging once I understood how to define classes and constructors. 
 ***
