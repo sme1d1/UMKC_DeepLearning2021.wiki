@@ -2,7 +2,7 @@ Scott McElfresh
 
 # Python Lesson 4: Machine Learning with Scikit-Learn
 
-a. This lesson was about what machine learning is and about what it is used for. Lesson 4 overviews multiple machine learning techniques and classification algorithms, as well as model evaluation. ICP 4 focused on Naïve Bayes and Support Vector Machines. 
+a. This lesson focused around what machine learning is and about what it is used for. Lesson 4 overviews multiple machine learning techniques and classification algorithms, as well as model evaluation. ICP 4 focused on Naïve Bayes and Support Vector Machines. 
 
 b. Our objective was to answer the question 'Do you think we should keep the feature 'Sex' in regards to its correlation to our target 'Survived' in the Titanic use case and to implement two machine learning methods on the glass.csv data set:
 
@@ -31,8 +31,8 @@ Output: my program outputs both a correlation matrix and a bar plot showing the 
 
 Output: my program outputs model accuracy and a correlation report. Because we have 
 ***
-![ICP4_1a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/ICP4_1_output.PNG?raw=true "ICP4_1a")
-![ICP4_1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/ICP4_1_survived_mf.PNG?raw=true "ICP4_1b")
+![ICP4_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/ICP4_2_output.PNG?raw=true "ICP4_2out")
+
 
 2d.[Video Link](https://)
 
