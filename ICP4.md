@@ -21,6 +21,8 @@ Output: my program outputs both a correlation matrix and a bar plot showing the 
 
 1e. This was a good introduction to feature analysis and data visualization. I learned about both positive and negative correlation and how to assess the output of the correlation between data set features. For example: passenger class has a negative correlation to survival because as the class number raised, survival decreased (you were less likely to survive as a third class passenger than a second or first class). The most challenging part of this assignment was exploring the features of the libraries for correlation - the slides only show correlation through pivoting features against each other but there are better methods to do this. 
 
+***
+
 2b. The second objective was to implement the Naïve Bayes Classifier on the glass.csv dataset and to evaluate our model.
 
 2c. Implementation: To implement the Naïve Bayes classifier, I first read the data and then separated it into a feature set (x) and target: 'Type' (y). I then used train_test_split with a defined random state to generate testing and training sets for my model. I employed Gaussian Naïve Bayes as my model and fit my training data to it. Following that, I predicted a target variable y (y_pred) based on our model and our test sample. As requested, I determined the model accuracy and created a classification report. After implemented both the Naïve Bayes and SVM on the data set, I went back and tested the data to determine if it had a normal distribution (it does) and if it is balanced (it isn't). 
