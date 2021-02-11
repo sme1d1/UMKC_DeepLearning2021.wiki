@@ -33,7 +33,7 @@ Output: my program outputs both a correlation matrix and a bar plot showing the 
 ![ICP4_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_2_code.PNG?raw=true "ICP4_2")
 ***
 
-Output: my program outputs model accuracy and a correlation report. Because we have 
+Output: my program outputs model accuracy and a correlation report. 
 ***
 ![ICP4_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_2_output.PNG?raw=true "ICP4_2out")
 
@@ -42,16 +42,26 @@ Output: my program outputs model accuracy and a correlation report. Because we h
 
 2e. This program was my first experience with machine learning and data science overall. After learning how to prepare the data set and implement the model, I spent a lot of time this week learning about how Naïve Bayes acts and about its limitations. Naïve Bayes is based on the assumption of independent features but its highly likely that our dataset features are not completely independent (I think this resulted in this model being less accurate that SVM). 
 ***
-3b. The objective for our third program was to use the Numpy library to create a vector of size 20 with random float values between 1 and 20. That vector was then to be reshaped into a 4 by 5 array and replace the maximum values of each row with zero without using a loop.
+3b. The third objective was to implement the Linear Support Vector Classifier on the glass.csv dataset and to evaluate our model.
 
-3c. Implementation: I created the vector of random floats using the np.random.uniform method and reshaped it to a 4,5 array with '.reshape' in a single line. I then used np.max to find the maximum values in each row. Next, I utilized np.in1d to create a 4 by 5 array of True False comparing the initial array and the max value array. Finally, I create a new array with the maximum values replaced with zero by using np.where. It uses the 'true/false' array as the condition to determine which values of the initial array to replace with zero.
-![ICP3_3a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_3_code1.PNG?raw=true "ICP3_3a")
+
+
+3c. Implementation: To implement the Linear Support Vector Classifier, I first read the data and then separated it into a feature set (x) and target: 'Type' (y). I then used train_test_split with a defined random state to generate testing and training sets for my model. I employed the Support Vector Classifier with linear kernel as my model and fit my training data to it. Following that, I predicted a target variable y (y_pred) based on our model and our test sample. As requested, I determined the model accuracy and created a classification report. Additionally I plotted to distribution of 'Type' in our training data and showed that it is unbalanced. The majority of the data consists of Type 1 and Type 2. 
+
 ***
-![ICP3_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP3/images/ICP3_3.PNG?raw=true "ICP3_3")
+![ICP4_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_3_code.PNG?raw=true "ICP4_3")
+***
 
-3d.[Video Link](https://youtu.be/MtyEnDyW7Nc)
+Output: my program outputs model accuracy, a correlation report, and training set Type distribution. The Type distribution was performed to help me evaluate the results of my models. 
+***
+![ICP4_3out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_3_output.PNG?raw=true "ICP4_3out")
+![ImbalancedData](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/imbalanceddata.PNG?raw=true "Imbalanced Data")
 
-3e. Numpy looks to be an incredibly powerful library with the capability to easily manipulate data. I learned who to generate vectors, reshape them into arrays, create zero-filled arrays, before some evaluations and conditional evaluations on data (min, max, greater than, etc.), and how to manipulate the data within arrays. Creating this program challenged me the most out of all the IPC programs (I thought it would be the easiest). The biggest issue I ran into was figuring out how to compare values in my arrays. Finding the max values was easy but I couldn't figure out how to compare the two arrays directly with np.where. My max value array was a different size than the initial array - this yielded other errors when trying to compare them directly with Numpy. Finding np.in1d in the documentation was key for my solution.
+
+3d.[Video Link](https://)
+
+3e. Implementing SVC works the same as GNB apart from specifying the additional kernel parameter. I experimented with other kernels to see if I could find a better fit for our data but linear yielded the best result apart from a polynomial model that was overfit. Again, I spent the majority of my time on this assignment learning about Support Vector Classification as opposed to the implementation of it. Based on 
+***
 
 
 
