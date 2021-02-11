@@ -14,7 +14,7 @@ b. Our objective was to answer the question 'Do you think we should keep the fea
 Output: my program outputs both a correlation matrix and a bar plot showing the relationship of 'Sex' and our target 'Survived', as distributed by passenger class 'Pclass'.  
 ***
 ![ICP4_1a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_1_output.PNG?raw=true "ICP4_1a")
-![ICP4_1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_1_survived_mf.PNG?raw=true "ICP4_1b")
+![ICP4_1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/4_1_survived_mf.PNG?raw=true "ICP4_1b")
 
 ***
 1d. [Video Link](https://)
