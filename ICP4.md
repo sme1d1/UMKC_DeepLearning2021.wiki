@@ -13,8 +13,8 @@ b. Our objective was to answer the question 'Do you think we should keep the fea
 
 Output: my program outputs both a correlation matrix and a bar plot showing the relationship of 'Sex' and our target 'Survived', as distributed by passenger class 'Pclass'.  
 ***
-![ICP4_1a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/ICP4_1_output.PNG?raw=true "ICP4_1a")
-![ICP4_1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/ICP4_1_survived_mf.PNG?raw=true "ICP4_1b")
+![ICP4_1a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_1_output.PNG?raw=true "ICP4_1a")
+![ICP4_1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_1_survived_mf.PNG?raw=true "ICP4_1b")
 
 ***
 1d. [Video Link](https://)
@@ -26,12 +26,12 @@ Output: my program outputs both a correlation matrix and a bar plot showing the 
 2c. Implementation: To implement the Naïve Bayes classifier, I first read the data and then separated it into a feature set (x) and target: 'Type' (y). I then used train_test_split with a defined random state to generate testing and training sets for my model. I employed Gaussian Naïve Bayes as my model and fit my training data to it. Following that, I predicted a target variable y (y_pred) based on our model and our test sample. As requested, I determined the model accuracy and created a classification report. After implemented both the Naïve Bayes and SVM on the data set, I went back and tested the data to determine if it had a normal distribution (it does) and if it is balanced (it isn't). 
 
 ***
-![ICP4_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/ICP4_2_code.PNG?raw=true "ICP4_2")
+![ICP4_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_2_code.PNG?raw=true "ICP4_2")
 ***
 
 Output: my program outputs model accuracy and a correlation report. Because we have 
 ***
-![ICP4_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/ICP4_2_output.PNG?raw=true "ICP4_2out")
+![ICP4_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_2_output.PNG?raw=true "ICP4_2out")
 
 
 2d.[Video Link](https://)
