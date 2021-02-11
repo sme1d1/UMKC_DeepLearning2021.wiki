@@ -64,6 +64,11 @@ Output: my program outputs model accuracy, a correlation report, and training se
 
 **SVC was the algorithm that had better accuracy. Initially I expected Naïve Bayes to be a more product more accurate predictions but SVC ended up being better suited for our data. Again, this is probably due to Naïve Bayes assumption's that features are independent and that our data was numerical. GNB performs better with categorical data. I tried removing highly negatively correlated features but then the data no longer had a Gaussian distribution and GNB performed even worse. Ultimately the model which produced more accurate predictions, was based on linear separation (SVC) than through Naïve Bayes classification.**
 
+***
+![GlassFeatures](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/glassfeatures.PNG?raw=true "Glass Feature Heat Graph")
+
+Chart I created to determine feature correlation in glass data set.
+
 
 
 
