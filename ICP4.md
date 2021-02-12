@@ -11,6 +11,7 @@ b. Our objective was to answer the question 'Do you think we should keep the fea
 **I determined that we should definitely keep this feature because there is a high correlation between the feature and our target: if you were female you were much more likely to survive.** 
 
 1c. Implementation: I started by determining the total amount of males and females in our population set (Males: 577 and Female: 314), given as 0 for male and 1 for female in the 'Sex' column of our data set to put my results into some context. I used the pandas.DataFrame.corr method to compute pairwise correlation of the columns of my data and printed the results. Then I used the seaborn library's catplot method to plot 'Sex' vs 'Survived' with regards to the 'Pclass' column as a bar graph. 
+
 ![ICP4_1code](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_1_code.PNG?raw=true "ICP4_1code")
 
 Output: my program outputs both a correlation matrix and a bar plot showing the relationship of 'Sex' and our target 'Survived', as distributed by passenger class 'Pclass'.  
@@ -19,7 +20,7 @@ Output: my program outputs both a correlation matrix and a bar plot showing the 
 ![ICP4_1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/4_1_survived_mf.PNG?raw=true "ICP4_1b")
 
 ***
-1d. [Video Link](https://)
+1d. [Video Link](https://youtu.be/Apoc6SmUgzA)
 
 1e. This was a good introduction to feature analysis and data visualization. I learned about both positive and negative correlation and how to assess the output of the correlation between data set features. For example: passenger class has a negative correlation to survival because as the class number raised, survival decreased (you were less likely to survive as a third class passenger than a second or first class). The most challenging part of this assignment was exploring the features of the libraries for correlation - the slides only show correlation through pivoting features against each other but there are better methods to do this. 
 
