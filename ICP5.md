@@ -66,9 +66,6 @@ Output: my program outputs scatter plots of prediction vs test data for revenue 
 ![ICP5_3plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot1.PNG?raw=true "ICP5_3plot1")
 ![ICP5_3plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot2.PNG?raw=true "ICP5_3plot2")
 ***
-Graph with only 3 highest correlated features modeled and outliers removed
-![ICP5_3plot3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot3.PNG?raw=true "ICP5_3plot3")
-
 Pivot Table of highest correlated feature P2 to revenue.
 ![ICP5_3plot4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot4.PNG?raw=true "ICP5_3plot4")
 
