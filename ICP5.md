@@ -2,19 +2,19 @@ Scott McElfresh
 
 # Python Lesson 5: Linear Regression, Categorical to Numerical Data conversion, and Outlier removal
 
-a. This lesson focused on Linear Regression models; it described how both simple and multiple explanatory variable forms of the models function. We learned about log transformation for skewed response variables, how to transform non-numeric features, and determining correlation of variables.
+a. This lesson focused on Linear Regression models; it described how both simple and multiple explanatory variable forms of the model functions. We learned about log transformation for skewed response variables, how to transform non-numeric features, and determining the correlation of variables.
 
-b. Our objective was to eliminate outlier data for the Garage Area field of the House Prices dataset. Additionally we were to perform Linear Regression on the Restaurant Revenue dataset and then fit model to only the 5 highest correlated features and evaluate our results.
+b. Our objective was to eliminate outlier data for the Garage Area field of the House Prices dataset. Additionally, we were to perform Linear Regression on the Restaurant Revenue dataset and then fit the model to only the 5 highest correlated features and evaluate our results.
 
 ---
 
-1b. The first objective delete the outlier data of the Garage Area feature in the House Prices dataset and to plot the Garage Area vs Sale Price. 
+1b. The first objective deletes the outlier data of the Garage Area feature in the House Prices dataset and to plot the Garage Area vs Sale Price. 
 
-1c. Implementation: to eliminate outlier data from the Garage Area field, I calculated Z-score by using a for loop, substracted the mean value of 'GarageArea' from each value and divided by the standard deviation. If that z-score was greater than 3 standard deviations, I added that value to an array 'outliers' and the index of that array to my 'outindex' array. These were printed as an output. Next I plotted the data in a scatter graph. Finally, I created NumPy arrays from my data, removed the outliers using np.delete, and plotted my data.
+1c. Implementation: to eliminate outlier data from the Garage Area field, I calculated Z-score by using a for loop, subtracted the mean value of 'GarageArea' from each value, and divided by the standard deviation. If that z-score was greater than 3 standard deviations, I added that value to an array 'outliers' and the index of that array to my 'outindex' array. These were printed as an output. Next, I plotted the data in a scatter graph. Finally, I created NumPy arrays from my data, removed the outliers using np.delete, and plotted my data.
 
 ![ICP5_1code](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_code.PNG?raw=true "ICP5_1code")
 
-Output: My program outputs the outliers of GarageArea and the indices of those value. This allowed me to verify that I the program was removing the specified values from the dataset. Additionally, it plots 'Garage Area' vs 'Sale Price' before and after the outlier data has been removed.
+Output: My program outputs the outliers of GarageArea and the indices of those values. This allowed me to verify that the program was removing the specified values from the dataset. Additionally, it plots 'Garage Area' vs 'Sale Price' before and after the outlier data has been removed.
 ***
 ![ICP5_1plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_plot1.PNG?raw=true "ICP5_1plot1")
 ![ICP5_1plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_plot2.PNG?raw=true "ICP5_1plot2")
@@ -22,11 +22,11 @@ Output: My program outputs the outliers of GarageArea and the indices of those v
 ***
 1d. [Video Link]() #ADD VIDEO LINK
 
-1e. This problem helped me brush the dust off some statistical knowledge that I haven't used in sometime; mainly how to calculate Z-score to determine outliers. Outliers are by definition rare and removing them can distorts your results because you're removing information that shows just how variable your data can be. Additionally, it seemed like an odd problem because outlier detection and elimination isn't mentioned in the lecture slides. The biggest challenge in this problem was determining what method of outlier removal to use as it wasn't specified - I chose z-score for its simplicity. 
+1e. This problem helped me brush the dust off some statistical knowledge that I haven't used in some time; mainly how to calculate Z-score to determine outliers. Outliers are by definition rare and removing them can distort your results because you're removing information that shows just how variable your data can be. Additionally, it seemed like an odd problem because outlier detection and elimination aren't mentioned in the lecture slides. The biggest challenge in this problem was determining what method of outlier removal to use as it wasn't specified - I chose z-score for its simplicity. 
 
 ***
 
-2b. The second objective was to perform multiple regression on the 'Restaurant Revenue Prediction' dataset. 
+2b. The second objective was to perform multiple regression on the 'Restaurant Revenue Prediction' dataset and evaluate our results using R^2 score and RMSE. 
 
 2c. Implementation: To implement the linear regression on the restaurant dataset, I loaded dataset and first checked the data for null values. No null elements were found, so next I worked to transform categorical features to numerical ones. Instead of using sklearn's Label Encoder, I instead set the categorical features 'City Group' and 'Type' to pandas 'category' data-type and then used cat.codes to generate numerical codes for the features. Next, I checked if our response variable 'revenue' was skewed by creating a histogram plot of the data. It was skewed positively, so I made a log transformation on it with np.log.
 
