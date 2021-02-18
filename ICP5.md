@@ -51,31 +51,31 @@ Output: my program outputs R^2 and RMSE scores for the linear regression on the 
 2e. This problem introduced me to the linear regression model and R^2 and RMSE evaluations. Additionally I learned how to check for skewed response variables and how to correct for them with a log transformation. Implementation wasn't terribly challenging, but I think this data set isn't best suited for linear regression to make accurate predictions about it. The results of problem three indicates this even more so.
 ***
 
-3b. The third objective was to implement the Linear Support Vector Classifier on the glass.csv dataset and to evaluate our model.
+3b. The third objective was to find the top 5 correlated features to our target revenue and build a model on those features. Then we use R^2 and RMSE scores to evaluate the model and compare them to our results in problem 2.
 
-3c. Implementation: To implement the Linear Support Vector Classifier, I first read the data and then separated it into a feature set (x) and target: 'Type' (y). I then used train_test_split with a defined random state to generate testing and training sets for my model. I employed the Support Vector Classifier with the linear kernel as my model and fit my training data to it. Following that, I predicted a target variable y (y_pred) based on our model and our test sample. As requested, I determined the model accuracy and created a classification report. Additionally, I plotted the distribution of 'Type' in our training data and showed that it is unbalanced. The majority of the data consists of Type 1 and Type 2. 
-
-***
-![ICP4_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_3_code.PNG?raw=true "ICP4_3")
-***
-
-Output: my program outputs model accuracy, a correlation report, and training set Type distribution. The Type distribution was performed to help me evaluate the results of my models. 
-***
-![ICP4_3out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_3_output.PNG?raw=true "ICP4_3out")
-![ImbalancedData](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/imbalanceddata.PNG?raw=true "Imbalanced Data")
-
-
-3d.[Video Link](https://youtu.be/EYWXlqkmw2M)
-
-3e. Implementing SVC works the same as GNB apart from specifying the additional kernel parameter. I experimented with other kernels to see if I could find a better fit for our data but linear yielded the best result apart from a polynomial model that was overfitted. Again, I spent the majority of my time on this assignment learning about Support Vector Classification as opposed to the implementation of it. This wasn't necessarily challenging apart from trying to visualize higher dimension sorting but was time-consuming. 
-
-**SVC was the algorithm that had better accuracy. Initially, I expected Naïve Bayes to be a more product more accurate prediction but SVC ended up being better suited for our data. Again, this is probably due to Naïve Bayes assumption's that features are independent and that our data was numerical. GNB performs better with categorical data. I tried removing highly negatively correlated features but then the data no longer had a Gaussian distribution and GNB performed even worse. Ultimately the model which produced more accurate predictions was based on linear separation (SVC) than through Naïve Bayes classification.**
+3c. Implementation: To start, I transformed categorical data to numerical data like I did in problem 2. Next correlation of features to revenue was determined using the .corr method. The data set was filtered to only include the top 5 most correlated features and log transformation was performed on revenue. Again, a testing and training set of data created and a linear regression model was made. I plotted the resulting predictions against the test data after the data was fit against the model. Again, RMSE and R^2 were calculated. As in problem 2, I evaluated the data with and without outliers removed. 
 
 ***
-![GlassFeatures](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/glassfeatures.PNG?raw=true "Glass Feature Heat Graph")
+![ICP5_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_code1.PNG?raw=true "ICP5_3")
+![ICP5_3b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_code2.PNG?raw=true "ICP5_3b")
+***
 
-Chart I created to determine feature correlation in the glass data set.
+Output: my program outputs scatter plots of prediction vs test data for revenue with and without outliers removed. Additionally, I performed linear regression against a model with only the top three correlated features and made a pivot table of the more correlated feature 'P2'. I performed the same analysis on the other features with correlation to revenue and none of them show a linear relationship. As the model is reduced to more correlated features, RMSE lowers and R^2 rises. Only when the most correlated features are modeled and outliers eliminated, does R^2 become positive (albeit small). This shows that our chosen model is a poor fit for our data and does not product accurate predictions. The low levels of correlation and pivot tables also support this evaluation. 
 
+***
+![ICP5_3plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/5_3_plot1.PNG?raw=true "ICP5_3plot1")
+![ICP5_3plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/5_3_plot2.PNG?raw=true "ICP5_3plot2")
+***
+Graph with only 3 highest correlated features modeled and outliers removed
+![ICP5_3plot3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/5_3_plot3.PNG?raw=true "ICP5_3plot3")
+
+Pivot Table of highest correlated feature P2 to revenue.
+![ICP5_3plot4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/5_3_plot4.PNG?raw=true "ICP5_3plot4")
+
+
+3d.[Video Link]()
+
+3e.
 
 
 
