@@ -10,20 +10,17 @@ b. Our objective was to eliminate outlier data for the Garage Area field of the 
 
 1b. The first objective delete the outlier data of the Garage Area feature in the House Prices dataset and to plot the Garage Area vs Sale Price. 
 
-1c. Implementation: to eliminate outlier data from the Garage Area field, I calculate Z-score 
+1c. Implementation: to eliminate outlier data from the Garage Area field, I calculate Z-score by using a for loop and substracting the mean value of 'GarageArea' from each value and dividing by the standard deviation. If that z-score is greater than 3 standard deviations, I add that value to an array 'outliers' and the index of that array to my 'outindex' array. These are printed as an output. Next I plot the data in a scatter graph. Finally, I create NumPy arrays from my data, remove the outliers using np.delete, and plot my data.
 
+![ICP5_1code](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_code.PNG?raw=true "ICP5_1code")
 
-# FINISH EDITING FROM HERE
-
-![ICP4_1code](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_1_code.PNG?raw=true "ICP4_1code")
-
-Output: my program outputs both a correlation matrix and a bar plot showing the relationship of 'Sex' and our target 'Survived', as distributed by passenger class 'Pclass'.  
+Output: My program outputs the outliers of GarageArea and the indices of those value. This allowed me to verify that I the program was removing the specified values from the dataset. Additionally, it plots 'Garage Area' vs 'Sale Price' before and after the outlier data has been removed.
 ***
-![ICP4_1a](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_1_output.PNG?raw=true "ICP4_1a")
-![ICP4_1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/4_1_survived_mf.PNG?raw=true "ICP4_1b")
+![ICP5_1plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_plot1.PNG?raw=true "ICP5_1plot1")
+![ICP5_1plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_plot2.PNG?raw=true "ICP5_1plot2")
 
 ***
-1d. [Video Link](https://youtu.be/Apoc6SmUgzA)
+1d. [Video Link]() #ADD VIDEO LINK
 
 1e. This was a good introduction to feature analysis and data visualization. I learned about both positive and negative correlation and how to assess the output of the correlation between data set features. For example; passenger class has a negative correlation to survival because as the class number raised, survival decreased (you were less likely to survive as a third-class passenger than a second or first class). The most challenging part of this assignment was exploring the features of the libraries for correlation - the slides only show correlation through pivoting features against each other but there are better methods to do this. 
 
