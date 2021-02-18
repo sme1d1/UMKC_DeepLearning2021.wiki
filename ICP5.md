@@ -28,17 +28,23 @@ Output: My program outputs the outliers of GarageArea and the indices of those v
 
 2b. The second objective was to perform multiple regression on the 'Restaurant Revenue Prediction' dataset. 
 
-2c. Implementation: To implement the linear regression on the restaurant dataset, I loaded dataset and first checked the data for null values. No null elements were found, so next I worked to transform categorical features to numerical ones. Instead of using sklearn's Label Encoder, I instead set the categorical features 'City Group' and 'Type' to pandas 'category' data-type and then used cat.codes to generate numerical codes for the features. Next, I checked if our response variable 'revenue' was skewed by creating a histogram plot of the data. It was skewed positively, so I made a log transformation on it with np.log. 
+2c. Implementation: To implement the linear regression on the restaurant dataset, I loaded dataset and first checked the data for null values. No null elements were found, so next I worked to transform categorical features to numerical ones. Instead of using sklearn's Label Encoder, I instead set the categorical features 'City Group' and 'Type' to pandas 'category' data-type and then used cat.codes to generate numerical codes for the features. Next, I checked if our response variable 'revenue' was skewed by creating a histogram plot of the data. It was skewed positively, so I made a log transformation on it with np.log.
 
-# EDIT HERE
+After preparing the data, I split it in to training and testing sets using train_test_split, apply the linear regression model, and then fit the data to the model. Next I made a regression prediction via .predict on our testing data. With that I was able to calculate an r2_score from our y_test data and y_pred prediction. Additionally I calculated the root mean square error (RMSE) and plotted our results. Using the same z-score outlier removal method from problem one, I also removed revenue outliers and ran regression again to see if it improved the model evaluations. 
+
 
 ***
-![ICP4_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_2_code.PNG?raw=true "ICP4_2")
+![ICP5_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_code1.PNG?raw=true "ICP5_2")
+![ICP5_2b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_code2.PNG?raw=true "ICP5_2b")
 ***
 
-Output: my program outputs model accuracy and a correlation report. 
+Output: my program outputs R^2 and RMSE scores for the linear regression on the data set with and without revenue outliers removed. Additionally it plots the data in scatter graphs and shows the skew in revenue before log transformation and distribution after the transformation. 
 ***
-![ICP4_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_2_output.PNG?raw=true "ICP4_2out")
+![ICP5_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_output.PNG?raw=true "5_2out")
+![ICP5_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_output.PNG?raw=true "5_2out")
+![ICP5_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_output.PNG?raw=true "5_2out")
+![ICP5_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_output.PNG?raw=true "5_2out")
+
 
 
 2d.[Video Link](https://youtu.be/i71QBpMzwCs)
