@@ -10,7 +10,7 @@ b. Our objective was to eliminate outlier data for the Garage Area field of the 
 
 1b. The first objective delete the outlier data of the Garage Area feature in the House Prices dataset and to plot the Garage Area vs Sale Price. 
 
-1c. Implementation: to eliminate outlier data from the Garage Area field, I calculate Z-score by using a for loop and substracting the mean value of 'GarageArea' from each value and dividing by the standard deviation. If that z-score is greater than 3 standard deviations, I add that value to an array 'outliers' and the index of that array to my 'outindex' array. These are printed as an output. Next I plot the data in a scatter graph. Finally, I create NumPy arrays from my data, remove the outliers using np.delete, and plot my data.
+1c. Implementation: to eliminate outlier data from the Garage Area field, I calculated Z-score by using a for loop, substracted the mean value of 'GarageArea' from each value and divided by the standard deviation. If that z-score was greater than 3 standard deviations, I added that value to an array 'outliers' and the index of that array to my 'outindex' array. These were printed as an output. Next I plotted the data in a scatter graph. Finally, I created NumPy arrays from my data, removed the outliers using np.delete, and plotted my data.
 
 ![ICP5_1code](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_code.PNG?raw=true "ICP5_1code")
 
@@ -22,13 +22,15 @@ Output: My program outputs the outliers of GarageArea and the indices of those v
 ***
 1d. [Video Link]() #ADD VIDEO LINK
 
-1e. This was a good introduction to feature analysis and data visualization. I learned about both positive and negative correlation and how to assess the output of the correlation between data set features. For example; passenger class has a negative correlation to survival because as the class number raised, survival decreased (you were less likely to survive as a third-class passenger than a second or first class). The most challenging part of this assignment was exploring the features of the libraries for correlation - the slides only show correlation through pivoting features against each other but there are better methods to do this. 
+1e. This problem helped me brush the dust off some statistical knowledge that I haven't used in sometime; mainly how to calculate Z-score to determine outliers. Outliers are by definition rare and removing them can distorts your results because you're removing information that shows just how variable your data can be. Additionally, it seemed like an odd problem because outlier detection and elimination isn't mentioned in the lecture slides. The biggest challenge in this problem was determining what method of outlier removal to use as it wasn't specified - I chose z-score for its simplicity. 
 
 ***
 
-2b. The second objective was to implement the Naïve Bayes Classifier on the glass.csv dataset and to evaluate our model.
+2b. The second objective was to perform multiple regression on the 'Restaurant Revenue Prediction' dataset. 
 
-2c. Implementation: To implement the Naïve Bayes classifier, I first read the data and then separated it into a feature set (x) and target: 'Type' (y). I then used train_test_split with a defined random state to generate testing and training sets for my model. I employed Gaussian Naïve Bayes as my model and fit my training data to it. Following that, I predicted a target variable y (y_pred) based on our model and our test sample. As requested, I determined the model accuracy and created a classification report. After implemented both the Naïve Bayes and SVM on the data set, I went back and tested the data to determine if it had a normal distribution (it does) and if it is balanced (it isn't). 
+2c. Implementation: To implement the linear regression on the restaurant dataset, I loaded dataset and first checked the data for null values. No null elements were found, so next I worked to transform categorical features to numerical ones. Instead of using sklearn's Label Encoder, I instead set the categorical features 'City Group' and 'Type' to pandas 'category' data-type and then used cat.codes to generate numerical codes for the features. Next, I checked if our response variable 'revenue' was skewed by creating a histogram plot of the data. It was skewed positively, so I made a log transformation on it with np.log. 
+
+# EDIT HERE
 
 ***
 ![ICP4_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/icp4_2_code.PNG?raw=true "ICP4_2")
