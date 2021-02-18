@@ -5,6 +5,7 @@ Scott McElfresh
 a. This lesson focused on Linear Regression models; it described how both simple and multiple explanatory variable forms of the models function. We learned about log transformation for skewed response variables, how to transform non-numeric features, and determining correlation of variables.
 
 b. Our objective was to eliminate outlier data for the Garage Area field of the House Prices dataset. Additionally we were to perform Linear Regression on the Restaurant Revenue dataset and then fit model to only the 5 highest correlated features and evaluate our results.
+
 ---
 
 1b. The first objective delete the outlier data of the Garage Area feature in the House Prices dataset and to plot the Garage Area vs Sale Price. 
