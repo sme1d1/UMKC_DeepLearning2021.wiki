@@ -63,14 +63,14 @@ Output: my program outputs R^2 and RMSE scores for the linear regression on the 
 Output: my program outputs scatter plots of prediction vs test data for revenue with and without outliers removed. Additionally, I performed linear regression against a model with only the top three correlated features and made a pivot table of the more correlated feature 'P2'. I performed the same analysis on the other features with correlation to revenue and none of them show a linear relationship. As the model is reduced to more correlated features, RMSE lowers and R^2 rises. Only when the most correlated features are modeled and outliers eliminated, does R^2 become positive (albeit small). This shows that our chosen model is a poor fit for our data and does not product accurate predictions. The low levels of correlation and pivot tables also support this evaluation. 
 
 ***
-![ICP5_3plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/5_3_plot1.PNG?raw=true "ICP5_3plot1")
-![ICP5_3plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/5_3_plot2.PNG?raw=true "ICP5_3plot2")
+![ICP5_3plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot1.PNG?raw=true "ICP5_3plot1")
+![ICP5_3plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot2.PNG?raw=true "ICP5_3plot2")
 ***
 Graph with only 3 highest correlated features modeled and outliers removed
-![ICP5_3plot3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/5_3_plot3.PNG?raw=true "ICP5_3plot3")
+![ICP5_3plot3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot3.PNG?raw=true "ICP5_3plot3")
 
 Pivot Table of highest correlated feature P2 to revenue.
-![ICP5_3plot4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP4/images/5_3_plot4.PNG?raw=true "ICP5_3plot4")
+![ICP5_3plot4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot4.PNG?raw=true "ICP5_3plot4")
 
 
 3d.[Video Link]()
