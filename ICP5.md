@@ -41,11 +41,10 @@ After preparing the data, I split it in to training and testing sets using train
 Output: my program outputs R^2 and RMSE scores for the linear regression on the data set with and without revenue outliers removed. Additionally it plots the data in scatter graphs and shows the skew in revenue before log transformation and distribution after the transformation. 
 ***
 ![ICP5_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_output.PNG?raw=true "5_2out")
-![ICP5_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_output.PNG?raw=true "5_2out")
-![ICP5_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_output.PNG?raw=true "5_2out")
-![ICP5_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_output.PNG?raw=true "5_2out")
-
-
+![ICP5_2out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_plot1.PNG?raw=true "5_2out1")
+![ICP5_2out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_plot2.PNG?raw=true "5_2out2")
+![ICP5_2out3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_skew_plot1.PNG?raw=true "5_2out3")
+![ICP5_2out4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_skew_plot2.PNG?raw=true "5_2out4")
 
 2d.[Video Link](https://youtu.be/i71QBpMzwCs)
 
