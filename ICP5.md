@@ -75,7 +75,7 @@ Pivot Table of highest correlated feature P2 to revenue.
 
 3d.[Video Link]()
 
-3e.
+3e. Prior to this problem, I'd been using heatmaps as a way to determine correlation, but printing the .corr results directly proves to be more accurate and quicker. The results of this problem show the obvious - creating a model based on features with higher correlation to a response variable, creates a better fitting model. I did learn a lot about how R^2 evaluation while working on these problems. I wish our data set aligned more with the model we were using though. 
 
 
 
