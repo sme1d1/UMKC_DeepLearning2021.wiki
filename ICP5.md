@@ -46,7 +46,7 @@ Output: my program outputs R^2 and RMSE scores for the linear regression on the 
 ![ICP5_2out3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_skew_plot1.PNG?raw=true "5_2out3")
 ![ICP5_2out4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_skew_plot2.PNG?raw=true "5_2out4")
 
-2d.[Video Link]()
+2d.[Video Link](https://youtu.be/fIJ87P4zFAg)
 
 2e. This problem introduced me to the linear regression model and R^2 and RMSE evaluations. Additionally, I learned how to check for skewed response variables and how to correct for them with a log transformation. Implementation wasn't terribly challenging, but I think this data set isn't best suited for linear regression to make accurate predictions about it. The results of problem three indicate this even more so.
 ***
