@@ -60,7 +60,7 @@ Output: my program outputs R^2 and RMSE scores for the linear regression on the 
 ![ICP5_3b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_code2.PNG?raw=true "ICP5_3b")
 ***
 
-Output: my program outputs the highest positively and negatively correlated features to revenue. It also scatter-plots of prediction vs test data for revenue with and without outliers removed. Additionally, I performed linear regression against a model with only the top three correlated features and made a pivot table of the more correlated feature 'P2'. I performed the same analysis on the other features with correlation to revenue and none of them show a linear relationship. As the model is reduced to more correlated features, RMSE lowers and R^2 rises. Only when the most correlated features are modeled and outliers eliminated, does R^2 become positive (albeit small). This shows that our chosen model is a poor fit for our data and does not produce accurate predictions. The low levels of correlation and pivot tables also support this evaluation. 
+Output: my program outputs the highest positively and negatively correlated features to revenue. It also scatter-plots of prediction vs test data for revenue with and without outliers removed. Additionally, I performed linear regression against a model with only the top three correlated features and made a pivot table of the more correlated feature 'P2'. I performed the same analysis on the other features with correlation to revenue and none of them show a linear relationship. As the model is reduced to more correlated features, RMSE lowers and R^2 rises (prediction and model fit improves over problem 2). Only when the most correlated features are modeled and outliers eliminated, does R^2 become positive (albeit small). This shows that our chosen model is a poor fit for our data and does not produce accurate predictions. The low levels of correlation and pivot tables also support this evaluation. 
 
 ***
 ![ICP5_3plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot1.PNG?raw=true "ICP5_3plot1")
@@ -70,9 +70,9 @@ Pivot Table of highest positively correlated feature P2 to revenue.
 ![ICP5_3plot4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot4.PNG?raw=true "ICP5_3plot4")
 
 
-3d.[Video Link]()
+3d.[Video Link](https://youtu.be/tmJdKCyy60I)
 
-3e. Prior to this problem, I'd been using heatmaps as a way to determine correlation, but printing the .corr results directly proves to be more accurate and quicker. The results of this problem show the obvious - creating a model based on features with higher correlation to a response variable, creates a better fitting model. I did learn a lot about how R^2 evaluation while working on these problems. I wish our data set aligned more with the model we were using though. 
+3e. Prior to this problem, I'd been using heatmaps as a way to determine correlation, but printing the .corr results directly proves to be more accurate and quicker. The results of this problem show the obvious - creating a model based on features with higher correlation to a response variable, creates a better fitting model. I did learn a lot about how R^2 evaluation while working on these problems. I wish our data set aligned more with the model we were using though. I didn't face any challenges completing this problem - it was just an refinement of the second problem.
 
 
 
