@@ -52,26 +52,23 @@ Output: my program outputs the amount of clusters to use (now 4 clusters from 10
 
 3b. The third object was to apply PCA on our scaled data and again to perform a silhouette score evaluation. We were then to plot the data. 
 
-3c. Implementation: The only difference in implementation from part two, is the application of principal component analysis to our scaled data. after 
+3c. Implementation: The only difference in implementation from part two, is the application of principal component analysis to our scaled data. Again I utilized the elbow finder (clusters were determined to be 4 with 10 initialized clusters). After creating our model and fitting our new data frame (scaled with PCA applied) to it, I calculated and printed silhouette score. To plot our data, I plotted the two PCA features against each other using a to loop scatter plot each point within each cluster. Additionally, I created a scree plot to show the variance ratio of our two principal components.
+***
+![ICP6_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_3_code_1.PNG?raw=true "ICP6_3")
+![ICP6_3b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_3_code_1.PNG?raw=true "ICP6_3b")
+***
+
+Output: The program outputs the number of clusters we're categorizing the data to, our silhouette score for the model with those clusters, and a scatter plot of the PCA features. Our first PCA feature has a higher variance and that can be seen in the wider distribution on the x axis. I also made a scree plot of our PCA features: We're retaining about 47% of our variance with only two components. Contributions from other components drop off sharply as shown in my second scree plot. 
 
 ***
-![ICP5_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_code1.PNG?raw=true "ICP5_3")
-![ICP5_3b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_code2.PNG?raw=true "ICP5_3b")
+![ICP6_3output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_3_output.PNG?raw=true "ICP6_3output")
+![ICP6_3plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_3_plot1.PNG?raw=true "ICP6_3plot1")
+![ICP6_3plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_3_plot2.PNG?raw=true "ICP6_3plot2")
+![ICP6_3plot3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/IPC6_3_screeplot_4pca.PNG?raw=true "ICP6_3plot3")
+
 ***
 
-Output: my program outputs the highest positively and negatively correlated features to revenue. It also scatter-plots of prediction vs test data for revenue with and without outliers removed. Additionally, I performed linear regression against a model with only the top three correlated features and made a pivot table of the more correlated feature 'P2'. I performed the same analysis on the other features with correlation to revenue and none of them show a linear relationship. As the model is reduced to more correlated features, RMSE lowers and R^2 rises (prediction and model fit improves over problem 2). Only when the most correlated features are modeled and outliers eliminated, does R^2 become positive (albeit small). This shows that our chosen model is a poor fit for our data and does not produce accurate predictions. The low levels of correlation and pivot tables also support this evaluation. 
-
-***
-![ICP5_3plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot1.PNG?raw=true "ICP5_3plot1")
-![ICP5_3plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot2.PNG?raw=true "ICP5_3plot2")
-***
-Pivot Table of highest positively correlated feature P2 to revenue.
-![ICP5_3plot4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_plot4.PNG?raw=true "ICP5_3plot4")
-
-
-3d.[Video Link](https://youtu.be/tmJdKCyy60I)
-
-3e. Prior to this problem, I'd been using heatmaps as a way to determine correlation, but printing the .corr results directly proves to be more accurate and quicker. The results of this problem show the obvious - creating a model based on features with higher correlation to a response variable, creates a better fitting model. I did learn a lot about how R^2 evaluation while working on these problems. I wish our data set aligned more with the model we were using though. I didn't face any challenges completing this problem - it was just an refinement of the second problem.
+3e. I learned about how valuable PCA can be by researching (and you can see a direct result in model evaluation). The dataset being ill-suited for K-means clustering made early results difficult to asses. Without a PCA scatter plot I would haven't had a clear understanding of how clusters were being determined or the results of the silhouette score. Yet again, the data set provided made learning more challenging. 
 
 
 
