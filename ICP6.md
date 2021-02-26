@@ -1,23 +1,25 @@
 Scott McElfresh
 
-# Python Lesson 5: Linear Regression, Categorical to Numerical Data conversion, and Outlier removal
+# K-Means Clustering using and Dimension reduction using PCA
 
-a. This lesson focused on Linear Regression models; it described how both simple and multiple explanatory variable forms of the model function. We learned about log transformation for skewed response variables, how to transform non-numeric features, and determining the correlation of variables.
+a. This lesson focused K-Means Clustering. K-means clustering is a way of categorizing data into cluster groups through mean distance calculation of centroids and cluster centers. We learned about how to apply the method to a data set, replace null values with average values in the data set, scale our data, and to apply principal component analysis. 
 
-b. Our objective was to eliminate outlier data for the Garage Area field of the House Prices dataset. Additionally, we were to perform Linear Regression on the Restaurant Revenue dataset and then fit the model to only the 5 highest correlated features and evaluate our results.
+b. Our objective was to apply k-means clustering to a data set, then scale the data and apply the method, followed by applying PCA with K-Means clustering. After each method implementation, a silhouette score was to be calculated.
 
 ---
 
-1b. The first objective deletes the outlier data of the Garage Area feature in the House Prices dataset and to plot the Garage Area vs Sale Price. 
+1b. The first objective was to remove nulls from our data set by replacing them with the mean value for those features. We were to apply the elbow method to find a good number of cluster for the algorithm and then calculate a silhouette score with that cluster amount. 
 
-1c. Implementation: to eliminate outlier data from the Garage Area field, I calculated Z-score by using a for loop, subtracted the mean value of 'GarageArea' from each value, and divided by the standard deviation. If that z-score was greater than 3 standard deviations, I added that value to an array 'outliers' and the index of that array to my 'outindex' array. These were printed as an output. Next, I plotted the data in a scatter graph. Finally, I created NumPy arrays from my data, removed the outliers using np.delete, and plotted my data.
+1c. Implementation: I loaded requisite libraries and then created my data frame from the .csv file. Next I displayed to amount of nulls in the data set and then used the pandas .fillna method to replace the null values with the mean value for both features with null data. I eliminated the categorical data 'CUST_ID' because it isn't relevant to the classification. I then defined two arrays: one for holding the sums of squared distances of the data samples to their nearest cluster centers. The other was for silhouette scores which is a ratio of how data point fits its cluster as compared to the nearest other cluster. I also declare two variable so I can easily adjust the number to centroids being used in the K-Means calculations. After setting up a dictionary with my keyword arguments for K-means, I use a loop to create the k-means model with a range of cluster amounts and fit my data to the model. In each loop iteration, an array is updated with the inertia (sum of squared distances of samples to nearest cluster). I run another loop after but calculating silhouette score and updated the silhouette score array. Next I create a plot for both of my generated arrays. In addition to looking at the elbow plot, I employed a library with a method for determining the elbow (good number of clusters) to help validate my assessment of the graph. Finally, I calculate the silhouette score for the elbow method determined amount of clusters. 
 
-![ICP5_1code](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_code.PNG?raw=true "ICP5_1code")
+![ICP6_1code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP_6_1_code_1.PNG?raw=true "ICP6_1code1")
+![ICP6_1code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP_6_1_code_2.PNG?raw=true "ICP6_1code2")
 
-Output: My program outputs the outliers of GarageArea and the indices of those values. This allowed me to verify that the program was removing the specified values from the dataset. Additionally, it plots 'Garage Area' vs 'Sale Price' before and after the outlier data has been removed.
+Output: My program outputs the features with null values. The number of clusters to use as determined by the elbow method and the silhouette score for the model using that amount of clusters. It also outputs two plots. The first shows our inertias compared to our cluster amounts so we can use the elbow method to find a good amount of clusters to use. The second plot shows our silhouette score compared the the number of clusters. The two don't necessarily correspond: the amount of clusters determined from the elbow method does not necessarily lend to the highest silhouette score. Additionally the amount of clusters, as determined by the elbow method, can change based on the number of random centroids we're generating. 
 ***
-![ICP5_1plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_plot1.PNG?raw=true "ICP5_1plot1")
-![ICP5_1plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_1_plot2.PNG?raw=true "ICP5_1plot2")
+![ICP6_1output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP_6_1_output.PNG?raw=true "ICP61_output")
+![ICP6_1plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP_6_1_plot1.PNG?raw=true "ICP6_1plot1")
+![ICP6_1plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP6_1_plot2.PNG?raw=true "ICP6_1plot2")
 
 ***
 1d. [Video Link]() #ADD VIDEO LINK
