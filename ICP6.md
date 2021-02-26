@@ -17,9 +17,9 @@ b. Our objective was to apply k-means clustering to a data set, then scale the d
 
 Output: My program outputs the features with null values. The number of clusters to use as determined by the elbow method and the silhouette score for the model using that amount of clusters. It also outputs two plots. The first shows our inertias compared to our cluster amounts so we can use the elbow method to find a good amount of clusters to use. The second plot shows our silhouette score compared the the number of clusters. The two don't necessarily correspond: the amount of clusters determined from the elbow method does not necessarily lend to the highest silhouette score. Additionally the amount of clusters, as determined by the elbow method, can change based on the number of random centroids we're generating. 
 ***
-![ICP6_1output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP_6_1_output.PNG?raw=true "ICP61_output")
-![ICP6_1plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP_6_1_plot1.PNG?raw=true "ICP6_1plot1")
-![ICP6_1plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP6_1_plot2.PNG?raw=true "ICP6_1plot2")
+![ICP6_1output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_1_output.PNG?raw=true "ICP61_output")
+![ICP6_1plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_1_plot1.PNG?raw=true "ICP6_1plot1")
+![ICP6_1plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_1_plot2.PNG?raw=true "ICP6_1plot2")
 
 ***
 1d. [Video Link]() #ADD VIDEO LINK
