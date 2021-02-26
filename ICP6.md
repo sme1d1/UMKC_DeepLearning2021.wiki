@@ -15,7 +15,7 @@ b. Our objective was to apply k-means clustering to a data set, then scale the d
 ![ICP6_1code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_1_code_1.PNG?raw=true "ICP6_1code1")
 ![ICP6_1code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_1_code_2.PNG?raw=true "ICP6_1code2")
 
-Output: My program outputs the features with null values. The number of clusters to use as determined by the elbow method and the silhouette score for the model using that amount of clusters. It also outputs two plots. The first shows our inertias compared to our cluster amounts so we can use the elbow method to find a good amount of clusters to use. The second plot shows our silhouette score compared the the number of clusters. The two don't necessarily correspond: the amount of clusters determined from the elbow method does not necessarily lend to the highest silhouette score. Additionally the amount of clusters, as determined by the elbow method, can change based on the number of random centroids we're generating. 
+Output: My program outputs the features with null values. The number of clusters to use as determined by the elbow method and the silhouette score for the model using that amount of clusters (In this case 3 clusters, based from 10 initial random centroids). It also outputs two plots. The first shows our inertias compared to our cluster amounts so we can use the elbow method to find a good amount of clusters to use. The second plot shows our silhouette score compared the the number of clusters. The two don't necessarily correspond: the amount of clusters determined from the elbow method does not necessarily lend to the highest silhouette score. Additionally the amount of clusters, as determined by the elbow method, can change based on the number of random centroids we're generating. 
 ***
 ![ICP6_1output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_1_output.PNG?raw=true "ICP61_output")
 ![ICP6_1plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_1_plot1.PNG?raw=true "ICP6_1plot1")
@@ -37,7 +37,7 @@ Output: My program outputs the features with null values. The number of clusters
 ![ICP6_2b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_code_2.PNG?raw=true "ICP6_2b")
 ***
 
-Output: my program outputs R^2 and RMSE scores for the linear regression on the data set with and without revenue outliers removed. Additionally, it plots the data in scatter graphs and shows the skew in revenue before log transformation and distribution after the transformation. 
+Output: my program outputs the amount of clusters to use (now 4 clusters from 10 initialized random centroids), the inertia and silhouette score plots, and the silhouette score for 4 clusters. Silhouette score actually goes down, but we're essentially comparing apples to oranges against the evaluation in part 1. Our model weights have changed and now are more representative of the data - we can only expect the silhouette score to change. Not only from the new amount of clusters we're calculating it from but from the scaled data. 
 ***
 
 ![ICP6_2output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_output.PNG?raw=true "ICP62_output")
@@ -45,14 +45,14 @@ Output: my program outputs R^2 and RMSE scores for the linear regression on the 
 ![ICP6_2plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_plot2.PNG?raw=true "ICP6_2plot2")
 ![ICP6_2plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_plot3.PNG?raw=true "ICP6_2plot3")
 
-2d.[Video Link](https://youtu.be/o3TjibaXE7g)
+2d.[Video Link](https://youtu.be/4laOpec8BxA) - Part 2 and 3 combined.
 
-2e. This problem introduced me to the linear regression model and R^2 and RMSE evaluations. Additionally, I learned how to check for skewed response variables and how to correct for them with a log transformation. Implementation wasn't terribly challenging, but I think this data set isn't best suited for linear regression to make accurate predictions about it. The results of problem three indicate this even more so.
+2e. This problem showed the value in scaling my data and I researched multiple scaling techniques and their application. Again there wasn't much of a challenge, but I felt like the question regarding the silhouette score was misleading. In part one, we're effectively feeding the model bad data because it the data hasn't been scaled and the model weights are skewed. So the model evaluation is irrelevant because the data hasn't been prepared to get meaningful results. 
 ***
 
-3b. The third objective was to find the top 5 correlated features to our target revenue and build a model on those features. Then we use R^2 and RMSE scores to evaluate the model and compare them to our results in problem 2.
+3b. The third object was to apply PCA on our scaled data and again to perform a silhouette score evaluation. We were then to plot the data. 
 
-3c. Implementation: To start, I transformed categorical data to numerical data as I did in problem 2. The correlation of features-to-revenue was determined using the .corr method. The data set was filtered to only include the top 5 most correlated features and log transformation was performed on revenue. Again, a testing and training set of data created and a linear regression model was made. I plotted the resulting predictions against the test data after the data was fit against the model. Again, RMSE and R^2 were calculated. As in problem 2, I evaluated the data with and without outliers removed. 
+3c. Implementation: The only difference in implementation from part two, is the application of principal component analysis to our scaled data. after 
 
 ***
 ![ICP5_3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_3_code1.PNG?raw=true "ICP5_3")
