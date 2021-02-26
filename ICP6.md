@@ -22,31 +22,28 @@ Output: My program outputs the features with null values. The number of clusters
 ![ICP6_1plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_1_plot2.PNG?raw=true "ICP6_1plot2")
 
 ***
-1d. [Video Link]() #ADD VIDEO LINK
+1d. [Video Link](https://youtu.be/kc_7QrJK13s)
 
-1e. This problem helped me brush the dust off some statistical knowledge that I haven't used in some time; mainly how to calculate Z-score to determine outliers. Outliers are by definition rare and removing them can distort your results because you're removing information that shows just how variable your data can be. Additionally, it seemed like an odd problem because outlier detection and elimination aren't mentioned in the lecture slides. The biggest challenge in this problem was determining what method of outlier removal to use as it wasn't specified - I chose z-score for its simplicity. 
-
-***
-
-2b. The second objective was to perform multiple regression on the 'Restaurant Revenue Prediction' dataset and evaluate our results using R^2 score and RMSE. 
-
-2c. Implementation: To implement the linear regression on the restaurant dataset, I loaded the dataset and first checked the data for null values. No null elements were found, so next, I worked to transform categorical features into numerical ones. Instead of using sklearn's Label Encoder, I instead set the categorical features 'City Group' and 'Type' to pandas 'category' data-type and then used cat.codes to generate numerical codes for the features. Next, I checked if our response variable 'revenue' was skewed by creating a histogram plot of the data. It was skewed positively, so I made a log transformation on it with np.log.
-
-After preparing the data, I split it into training and testing sets using train_test_split, apply the linear regression model, and then fit the data to the model. Next, I made a regression prediction via .predict on our testing data. With that, I was able to calculate an r2_score from our y_test data and y_pred prediction. Additionally, I calculated the root mean square error (RMSE) and plotted our results. Using the same z-score outlier removal method from problem one, I also removed revenue outliers and ran regression again to see if it improved the model evaluations. 
-
+1e. I learned about K-Means clustering while trying to implement this problem. Less from the problem itself, but more in attempt to understand the arguments of the model that I was applying. It wasn't necessarily challenging, but I think the fact that the data set doesn't lend itself to clustering well made this more challenging to understand.
 
 ***
-![ICP5_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_code1.PNG?raw=true "ICP5_2")
-![ICP5_2b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_code2.PNG?raw=true "ICP5_2b")
+
+2b. The second objective was to apply feature scaling, apply KMeans on the scaled data, and then calculate silhouette score. If it improves, we should justify why.
+
+2c. Implementation: The data is prepared in the same way as in part 1, but in part 2, I'm employing the standard scaler on my data. As in part 1, nulls are removed and the categorical 'CUST_ID' is dropped. To determine the type of scaler to use, I find plotted a feature to see if we had a normalized distribution of data (I was checking to see if MinMaxScaler would be more suited to our data set). We have skewed features in the data set so I use Standard Scaler. There are also to outliers in the data set, which Standard Scaler doesn't accommodate for, but it was the best choice overall. After the scaler was selected, the data was fit to the scaler, and a new data-frame was created from the transformed data. I then applied K-Means to this scaled data and created the same plots as in part 1. 
+
+***
+![ICP6_2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_code_1.PNG?raw=true "ICP6_2")
+![ICP6_2b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_code_2.PNG?raw=true "ICP6_2b")
 ***
 
 Output: my program outputs R^2 and RMSE scores for the linear regression on the data set with and without revenue outliers removed. Additionally, it plots the data in scatter graphs and shows the skew in revenue before log transformation and distribution after the transformation. 
 ***
-![ICP5_2out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_output.PNG?raw=true "5_2out")
-![ICP5_2out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_plot1.PNG?raw=true "5_2out1")
-![ICP5_2out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_plot2.PNG?raw=true "5_2out2")
-![ICP5_2out3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_skew_plot1.PNG?raw=true "5_2out3")
-![ICP5_2out4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP5/images/5_2_skew_plot2.PNG?raw=true "5_2out4")
+
+![ICP6_2output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_output.PNG?raw=true "ICP62_output")
+![ICP6_2plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_plot1.PNG?raw=true "ICP6_2plot1")
+![ICP6_2plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_plot2.PNG?raw=true "ICP6_2plot2")
+![ICP6_2plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/IPC6/images/ICP_6_2_plot3.PNG?raw=true "ICP6_2plot3")
 
 2d.[Video Link](https://youtu.be/o3TjibaXE7g)
 
