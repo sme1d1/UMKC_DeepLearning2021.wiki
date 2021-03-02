@@ -53,10 +53,12 @@ To complete the first objective of tokenization, I used both the sent_tokenize a
 Tokenization output samples:
  
 Sentence token (stoken) sample output: 
+
 ![ICP7_2_output_stoken](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_stoken.PNG?raw=true "ICP7_2_output_stoken")
 
 ***
 Word token (wtoken) sample output: 
+
 ![ICP7_2_output_wtoken](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_wtoken.PNG?raw=true "ICP7_2_output_wtoken")
 ***
 
