@@ -102,7 +102,7 @@ NER sample output:
 
 2d.[Video Link]() -
 
-2e. This problem showed the value 
+2e. Executing this assignment really showed how to implement a lot of natural learning methods on a data set. Additionally I learning about the importance of doing preprocessing on data for NLP methods. There wasn't much challenge in implementing the methods but I wish I understood the use cases for the methods more. 
 ***
 
 
