@@ -83,6 +83,7 @@ Trigrams are created by using the ngram method on my string and defining the spl
 
 Trigram sample output:
 ![ICP7_2_output_trigrams](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_trigrams.PNG?raw=true "ICP7_2_output_trigrams")
+***
 
 Finally, Named Entity Recognition is implemented by creating a list for the NER output. Next a for loop applies the combined ne_chunk, pos_tag, and wordpunct_tokenize methods on each sentence in my stokens list. The NER list is then appended with the applied NER output. 
 
