@@ -66,6 +66,7 @@ Parts of speech is implemented in a single line using pos_tag on my word token l
 ![ICP7_2_code3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code3.PNG?raw=true "ICP7_2_code3")
 
 Parts of speech sample output:
+
 ![ICP7_2_output_pos](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_pos.PNG?raw=true "ICP7_2_output_pos")
 
 Stemming is implemented by first defining our stemmers (Porter, Lancaster, and Snowball). Then I created three lists for the output of each concatenated with the word the stemming is being applied to. Using a for loop, each list is appended to with its respective stemmer. 
@@ -73,6 +74,7 @@ Stemming is implemented by first defining our stemmers (Porter, Lancaster, and S
 ![ICP7_2_code4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code4.PNG?raw=true "ICP7_2_code4")
 
 Stemming sample output (stemList_P[5:10]):
+
 ![ICP7_2_output_stemming](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_stemming.PNG?raw=true "ICP7_2_output_stemming")
 
 Lemmatization is implemented in almost an identical manner that stemming is. First I created a list for the output the lemmatization concatenated with the word the lemmatization is being applied to. Using a for loop, the list is appended to.
@@ -86,6 +88,7 @@ Trigrams are created by using the ngram method on my string and defining the spl
 ![ICP7_2_code6](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code6.PNG?raw=true "ICP7_2_code6")
 
 Trigram sample output:
+
 ![ICP7_2_output_trigrams](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_trigrams.PNG?raw=true "ICP7_2_output_trigrams")
 ***
 
@@ -94,6 +97,7 @@ Finally, Named Entity Recognition is implemented by creating a list for the NER 
 ![ICP7_2_code7](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code7.PNG?raw=true "ICP7_2_code7")
 
 NER sample output:
+
 ![ICP7_2_output_ner](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_ner.PNG?raw=true "ICP7_2_output_ner")
 
 2d.[Video Link]() -
