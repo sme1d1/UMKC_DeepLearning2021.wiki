@@ -38,12 +38,6 @@ Output: Accuracy improved with the change in classifier and ngram range, but wen
 2b. The objective of our second problem was to web-scrape the text contents of the Google wiki page to a text file: input.txt. Then we were to apply the natural language processing methods of stemming, lemmatization, tokenization, parts of speech, named entity recognition, and the creation of trigrams. 
 
 ***
-ICP 7_2 Code:
-
-
-![ICP7_2_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code2.PNG?raw=true "ICP7_2_code2")
-![ICP7_2_code3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code3.PNG?raw=true "ICP7_2_code3")
-***
 
 2c. Implementation: 
 To start, I imported requests and Beautiful soup so I could use requests.get to download the contents of http://en.wikipedia.org/wiki/Google. Next I created input.txt with the append argument so it could be written to and encoded it as utf-8. This encoding was done to eliminate the UnicodeEncodeError I was getting before doing so. I then used Beautiful soup to parse the page contents as html and return all the text content. To eliminate html code I didn't want in my text corpus, I created a dictionary of all the tags used on the page. After defining a string to keep my text content, I made a list of all the tags in the dictionary I didn't want to keep. Then I used a for loop to check the tags of each word. BeautifulSoup's .parent allows you access an element’s parent element - in this case our html tags. So tag not in my garbage list was kept and appended to my bigString string. I then used the replace method to get rid of slashes and new lines from my string. Finally to complete my input.txt, I wrote the contents of my string to the file. 
