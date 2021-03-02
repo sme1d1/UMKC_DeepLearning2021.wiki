@@ -26,7 +26,7 @@ Finally the fidf vectorizer argument stop_words='english' was added.
 
 ![ICP7_output4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_output4.PNG?raw=true "ICP7_output4")
 
-Output: Accuracy improved with the change in classifier and ngram range, but went down with the addition of the stop words argument. It is curious as to why our accuracy dropped .12% but it such a negligible decrease, I think the performance increase from eliminating the stop words is preferential. 
+Output: Accuracy improved with the change in classifier and ngram range, but went down with the addition of the stop words argument. It is curious as to why our accuracy dropped .12% but it is such a negligible decrease, I think the performance increase from eliminating the stop words is preferential. 
 
 ***
 1d. [Video Link]()
