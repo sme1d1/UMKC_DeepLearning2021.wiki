@@ -64,7 +64,7 @@ Output: The program outputs the number of clusters we're categorizing the data t
 ![ICP6_3output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP_6_3_output.PNG?raw=true "ICP6_3output")
 ![ICP6_3plot1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP_6_3_plot1.PNG?raw=true "ICP6_3plot1")
 ![ICP6_3plot2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP_6_3_plot2.PNG?raw=true "ICP6_3plot2")
-![ICP6_3plot3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/ICP6_3_screeplot_4pca.PNG?raw=true "ICP6_3plot3")
+![ICP6_3plot3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP6/images/IPC6_3_screeplot_4pca.PNG?raw=true "ICP6_3plot3")
 
 ***
 
