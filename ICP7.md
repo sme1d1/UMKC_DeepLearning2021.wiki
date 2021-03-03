@@ -100,7 +100,7 @@ NER sample output:
 
 ![ICP7_2_output_ner](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_ner.PNG?raw=true "ICP7_2_output_ner")
 
-2d.[Video Link]() -
+2d.[Video Link](https://youtu.be/7AFZwj1pypk)
 
 2e. Executing this assignment really showed how to implement a lot of natural learning methods on a data set. Additionally I learning about the importance of doing preprocessing on data for NLP methods. There wasn't much challenge in implementing the methods but I wish I understood the use cases for the methods more. 
 ***
