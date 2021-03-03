@@ -29,7 +29,7 @@ Finally the fidf vectorizer argument stop_words='english' was added.
 Output: Accuracy improved with the change in classifier and ngram range, but went down with the addition of the stop words argument. It is curious as to why our accuracy dropped .12% but it is such a negligible decrease, I think the performance increase from eliminating the stop words is preferential. 
 
 ***
-1d. [Video Link]()
+1d. [Video Link](https://youtu.be/VMG3T9MLDEE)
 
 1e. This problem taught me the benefits of preprocessing or data to enhance the performance of our text classification model. There wasn't any challenge except that some of the language in the question was ambiguous; the assignment says to use the right modules from NLTK and then asks us to us SVM. NLTK has an SVM module that is depreciated so that confused me at first - apart from the misstart, everything else went smoothly.
 
