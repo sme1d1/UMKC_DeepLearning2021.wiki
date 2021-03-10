@@ -40,6 +40,11 @@ This resulted in the following output:
 
 The plots show that with more dense hidden layers, the model is overfitting much sooner (around 5 epochs) and we actually have a decrease in validation accuracy. Model accuracy increases but this is really just a result of overfitting. With enough layers and epochs, our accuracy would rise to 100% but this would just be fitting noise. At the inflection point, we have around the same accuracy as we did with fewer layers. 
 
+Problem 1 Python Code:
+
+![8_1_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_code1.PNG?raw=true "8_1_code1")
+![8_1_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_code2.PNG?raw=true "8_1_code2")
+
 ***
 1d. [Video Link]()
 
@@ -53,13 +58,21 @@ The plots show that with more dense hidden layers, the model is overfitting much
 
 Training the network against the non-normalized data set yielded the following results:
 
-![8_2_unscalled_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscalled_output.PNG?raw=true "8_2_unscalled_output")
+![8_2_unscaled_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscaled_output.PNG?raw=true "8_2_unscalled_output")
 
-![8_2_unscalled_loss_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscalled_loss_plot.PNG?raw=true "8_2_unscalled_loss_plot")
+![8_2_unscaled_loss_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscaled_loss_plot.PNG?raw=true "8_2_unscalled_loss_plot")
 
-![8_2_unscalled_accuracy_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscalled_accuracy_plot.PNG?raw=true "8_2_unscalled_accuracy_plot")
+![8_2_unscaled_accuracy_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscaled_accuracy_plot.PNG?raw=true "8_2_unscaled_accuracy_plot")
 
-The results are unreliable as seen by the both the accuracy and loss plots. Normalization must be performed so 
+The results are unreliable as seen by the both the accuracy and loss plots. Normalization must be performed so featuring weight is correctly assessed. 
+
+Scaling the data results is the following output:
+
+![8_2_scaled_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_scaled_output.PNG?raw=true "8_2_scaled_output")
+
+![8_2_scaled_loss_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_scaled_loss_plot.PNG?raw=true "8_2_scaled_loss_plot")
+
+![8_2_scaled_accuracy_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_scaled_accuracy_plot.PNG?raw=true "8_2_scaled_accuracy_plot")
 
 2d.[Video Link]()
 
