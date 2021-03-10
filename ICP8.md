@@ -38,11 +38,12 @@ This resulted in the following output:
 
 ![8_1_manylayers_accuracy_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_manylayers_accuracy_plot.PNG?raw=true "8_1_manylayers_accuracy_plot")
 
+The plots show that with more dense hidden layers, the model is overfitting much sooner (around 5 epochs) and we actually have a decrease in validation accuracy. Model accuracy increases but this is really just a result of overfitting. With enough layers and epochs, our accuracy would rise to 100% but this would just be fitting noise. At the inflection point, we have around the same accuracy as we did with fewer layers. 
 
 ***
 1d. [Video Link]()
 
-1e. This problem taught me 
+1e. This problem taught me the difference between predicted model accuracy and actual model accuracy using a validation set. Hidden layers must be assigned appropriately to the given data set to actually improve the neural net performance. As shown in previous assignments, data must be scaled appropriately for results to be meaningful due to correct feature weighting. 
 ***
 
 2b. The objective of our second problem was to web-scrape the text contents of the Google wiki page to a text file: input.txt. Then we were to apply the natural language processing methods of stemming, lemmatization, tokenization, parts of speech, named entity recognition, and the creation of trigrams. 
