@@ -46,8 +46,7 @@ The plots show that with more dense hidden layers, the model is overfitting much
 1e. This problem taught me the difference between predicted model accuracy and actual model accuracy using a validation set. Hidden layers must be assigned appropriately to the given data set to actually improve the neural net performance. As shown in previous assignments, data must be scaled appropriately for results to be meaningful due to correct feature weighting. 
 ***
 
-2b. The objective of our second problem was to web-scrape the text contents of the Google wiki page to a text file: input.txt. Then we were to apply the natural language processing methods of stemming, lemmatization, tokenization, parts of speech, named entity recognition, and the creation of trigrams. 
-
+2b. Part 2 and 3 of the assignment were to train our neural network on the breast cancer data set. Changes (
 ***
 
 2c. Implementation: 
