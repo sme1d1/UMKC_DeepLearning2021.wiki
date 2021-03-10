@@ -46,73 +46,22 @@ The plots show that with more dense hidden layers, the model is overfitting much
 1e. This problem taught me the difference between predicted model accuracy and actual model accuracy using a validation set. Hidden layers must be assigned appropriately to the given data set to actually improve the neural net performance. As shown in previous assignments, data must be scaled appropriately for results to be meaningful due to correct feature weighting. 
 ***
 
-2b. Part 2 and 3 of the assignment were to train our neural network on the breast cancer data set. Changes (
+2b. Part 2 and 3 of the assignment were to train our neural network on the breast cancer data set. To start, changes were needed on the dataset. Next we were to normalize the data and see how it affected accuracy. 
 ***
 
-2c. Implementation: 
-To start, I imported requests and Beautiful soup so I could use requests.get to download the contents of http://en.wikipedia.org/wiki/Google. Next I created input.txt with the append argument so it could be written to and encoded it as utf-8. This encoding was done to eliminate the UnicodeEncodeError I was getting before doing so. I then used Beautiful soup to parse the page contents as html and return all the text content. To eliminate html code I didn't want in my text corpus, I created a dictionary of all the tags used on the page. After defining a string to keep my text content, I made a list of all the tags in the dictionary I didn't want to keep. Then I used a for loop to check the tags of each word. BeautifulSoup's .parent allows you access an element’s parent element - in this case our html tags. So tag not in my garbage list was kept and appended to my bigString string. I then used the replace method to get rid of slashes and new lines from my string. Finally to complete my input.txt, I wrote the contents of my string to the file. 
+2c. Implementation: After loading the data set and creating a dataframe, I printed off a list of headers and checked for nulls in the data set. The diagnosis feature needed to be converted from categorical data to numerical. This was set as the response variable. Next the no-correlation 'id' feature and nulls were dropped from the dataset. I then created a normalized data set and two train_test_splits, one for the scaled data and one for the non-normalized data. 
 
-![ICP7_2_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code1.PNG?raw=true "ICP7_2_code1")
+Training the network against the non-normalized data set yielded the following results:
 
-After the creation of my input.txt file, I imported all my needed NLP methods from the nltk library. Next I opened my input.txt file as read-only and generated a string bigString from its contents. 
+![8_2_unscalled_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscalled_output.PNG?raw=true "8_2_unscalled_output")
 
-To complete the first objective of tokenization, I used both the sent_tokenize and word_tokenize methods on my string to create both a tokenized sentence and word list. 
+![8_2_unscalled_loss_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscalled_loss_plot.PNG?raw=true "8_2_unscalled_loss_plot")
 
-![ICP7_2_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code2.PNG?raw=true "ICP7_2_code2")
+![8_2_unscalled_accuracy_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscalled_accuracy_plot.PNG?raw=true "8_2_unscalled_accuracy_plot")
 
-Tokenization output samples:
- 
-Sentence token (stoken) sample output: 
+2d.[Video Link]()
 
-![ICP7_2_output_stoken](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_stoken.PNG?raw=true "ICP7_2_output_stoken")
-
-***
-Word token (wtoken) sample output: 
-
-![ICP7_2_output_wtoken](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_wtoken.PNG?raw=true "ICP7_2_output_wtoken")
-***
-
-Parts of speech is implemented in a single line using pos_tag on my word token list.
-![ICP7_2_code3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code3.PNG?raw=true "ICP7_2_code3")
-
-Parts of speech sample output:
-
-![ICP7_2_output_pos](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_pos.PNG?raw=true "ICP7_2_output_pos")
-
-Stemming is implemented by first defining our stemmers (Porter, Lancaster, and Snowball). Then I created three lists for the output of each concatenated with the word the stemming is being applied to. Using a for loop, each list is appended to with its respective stemmer. 
-
-![ICP7_2_code4](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code4.PNG?raw=true "ICP7_2_code4")
-
-Stemming sample output (stemList_P[5:10]):
-
-![ICP7_2_output_stemming](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_stemming.PNG?raw=true "ICP7_2_output_stemming")
-
-Lemmatization is implemented in almost an identical manner that stemming is. First I created a list for the output the lemmatization concatenated with the word the lemmatization is being applied to. Using a for loop, the list is appended to.
-
-![ICP7_2_code5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code5.PNG?raw=true "ICP7_2_code5")
-
-Lemmatization sample output:
-![ICP7_2_output_lem](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_lem.PNG?raw=true "ICP7_2_output_lem")
-
-Trigrams are created by using the ngram method on my string and defining the split to 3.
-![ICP7_2_code6](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code6.PNG?raw=true "ICP7_2_code6")
-
-Trigram sample output:
-
-![ICP7_2_output_trigrams](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_trigrams.PNG?raw=true "ICP7_2_output_trigrams")
-***
-
-Finally, Named Entity Recognition is implemented by creating a list for the NER output. Next a for loop applies the combined ne_chunk, pos_tag, and wordpunct_tokenize methods on each sentence in my stokens list. The NER list is then appended with the applied NER output. 
-
-![ICP7_2_code7](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_code7.PNG?raw=true "ICP7_2_code7")
-
-NER sample output:
-
-![ICP7_2_output_ner](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP7/images/ICP7_2_output_ner.PNG?raw=true "ICP7_2_output_ner")
-
-2d.[Video Link](https://youtu.be/7AFZwj1pypk)
-
-2e. Executing this assignment really showed how to implement a lot of natural learning methods on a data set. Additionally I learning about the importance of doing preprocessing on data for NLP methods. There wasn't much challenge in implementing the methods but I wish I understood the use cases for the methods more. 
+2e. Executing this assignment really showed how 
 ***
 
 
