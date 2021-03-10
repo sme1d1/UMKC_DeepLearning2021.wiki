@@ -25,6 +25,21 @@ Output: Plotting the training model's loss vs a validation set's loss shows that
 ![8_1_fewlayers_accuracy_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_fewlayers_accuracy_plot.PNG?raw=true "8_1_fewlayers_accuracy_plot")
 
 ***
+
+As requested, I added hidden layers to the neural network to see how accuracy was affected.
+
+![8_1_manylayers_code](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_manylayers_code.PNG?raw=true "8_1_manylayers_code")
+
+This resulted in the following output:
+
+![8_1_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_output.PNG?raw=true "8_1_output")
+
+![8_1_manylayers_loss_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_manylayers_loss_plot.PNG?raw=true "8_1_manylayers_loss_plot")
+
+![8_1_manylayers_accuracy_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_manylayers_accuracy_plot.PNG?raw=true "8_1_manylayers_accuracy_plot")
+
+
+***
 1d. [Video Link]()
 
 1e. This problem taught me 
