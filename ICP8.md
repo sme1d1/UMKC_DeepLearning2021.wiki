@@ -59,6 +59,8 @@ Training the network against the non-normalized data set yielded the following r
 
 ![8_2_unscalled_accuracy_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_unscalled_accuracy_plot.PNG?raw=true "8_2_unscalled_accuracy_plot")
 
+The results are unreliable as seen by the both the accuracy and loss plots. Normalization must be performed so 
+
 2d.[Video Link]()
 
 2e. Executing this assignment really showed how 
