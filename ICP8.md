@@ -76,6 +76,11 @@ Scaling the data results is the following output:
 
 Normalizing our data increases accuracy and we get a good validation results before the model overfits of around 95% validation accuracy. 
 
+Problem 2 Python Code:
+
+![8_2_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_code1.PNG?raw=true "8_2_code1")
+![8_2_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_2_code2.PNG?raw=true "8_2_code2")
+
 2d.[Video Link]()
 
 2e. This assignment again validated the importance of preformatting data. While not discussed in the lecture, validation data is important because it allows us evaluate our testing data and plot it. This in turn allows us to see when a model becomes overfitted. The employed methods always led to overfitting so I think another method may be needed in training our model - I'll continue researching this. The assignment didn't pose too many problems apart from needing to learn how to validate our testing data. I think without the visualization, it would be easy to think that your model was a perfect fit for your dataset - adding enough hidden layers and epochs eventually model loss would go towards zero and accuracy to one (100%) but this would just be an extreme overfit of the model. 
