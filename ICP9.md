@@ -10,21 +10,22 @@ b. Our objective was to train a neural network against a handwriting dataset for
 
 Problem 1 Python Code:
 
-![icp9_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/icp9_code1.PNG?raw=true "icp9_code1")
-![icp9_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/icp9_code2.PNG?raw=true "icp9_code2")
+![icp9_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/icp9_code1.PNG?raw=true "icp9_code1")
+![icp9_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/icp9_code2.PNG?raw=true "icp9_code2")
 
 
-1b. The first objective was to train a neural network on the diabetes dataset and change the amount of Deep Layers to see how accuracy was affected.
+1b. The first objective was to plot accuracy and loss of our training and validation data. I did this in the same way as in the previous assignment, using history.keys. 
 
-1c. Implementation: To start I separated the dataset into a response variable and feature set (the code from the slides had to be modified as it yielded errors). Running the dataset without scaling yielded odd validation results, so I also scaled the dataset using sklearn StandardScaler. 
+1c. Implementation: After fitting our data with a validation set:
+history = model.fit(train_data, train_labels_one_hot, batch_size=256, epochs=8, verbose=2, validation_data=(test_data, test_labels_one_hot)), I printed the history keys to find out what keys to plot (history.hisotry.keys()). This resulted it 'accuracy', 'val_accuracy', 'loss', and 'val_loss'. I used these keys to then plot the training and validation loss and accuracy per epoch in two plots.
 
-![8_1_fewlayers_code](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_fewlayers_code.PNG?raw=true "8_1_fewlayers_code")
+![icp9_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/icp9_code2.PNG?raw=true "icp9_code2")
 
-Using only one hidden layer resulted in the following:
+Output: The plots shows our validation accuracy to be around 97.6% with no overfitting occurring (overfitting eventually happens with more than 8 epoch with my network setup, shown by an inflection point validation loss rising while training data continues to fall).
 
-![8_1_fewlayers_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_fewlayers_output.PNG?raw=true "8_1_fewlayers_output")
-
-Output: Plotting the training model's loss vs a validation set's loss shows that the model starts to overfit at around 20 epochs. At this inflection point, the validation loss starts to rise while the model's loss continues to decrease. At the same point on my plot of model and validation accuracy per epoch, we see results of around 77%. 
+![two_layers_lossplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/two_layers_lossplot.PNG?raw=true "two_layers_lossplot")
+![two_layers_accplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/two_layers_accplot.PNG?raw=true "two_layers_accplot")
+ 
 
 ![8_1_fewlayers_loss_plot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_fewlayers_loss_plot.PNG?raw=true "8_1_fewlayers_loss_plot")
 
