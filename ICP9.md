@@ -59,7 +59,7 @@ Additionally I created a plot of twenty of the test images to see if any were be
  ![unscaled_lossplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/unscaled_lossplot.PNG?raw=true "unscaled_lossplot")
  ![unscaled_accplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/unscaled_accplot.PNG?raw=true "unscaled_accplot")
 
-1d. [Video Link]().
+1d. [Video Link](https://youtu.be/WSkU3Te5exw).
 
 1e. In this assignment I mainly learned more about about the plot function because of my work with validation on the previous assignment. I do feel like the slides gave an in depth explanation of neural networks - it was very insightful. I didn't face any challenges in completing the assingment.
 ***
