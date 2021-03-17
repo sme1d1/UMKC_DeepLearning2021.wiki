@@ -34,7 +34,17 @@ Output: The plots shows our validation accuracy to be around 97.6% with no overf
 
 1b2. Our next objective was to plot an image and do inferencing to check what the model would predict the image to be.
 
-1c2. To implement this I created a plot using matplotlib.pysplot. 
+1c2. To implement this I created a plot using matplotlib.pysplot.imshow. For inference, I used: 
+
+```python
+infer = str(np.argmax(model.predict(test_data[0].reshape(1, 784))))
+```
+and labeled the image with its test label and the model prediction:
+
+![single](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/single.PNG?raw=true "single")
+
+Additionally I created a plot of twenty of the test images to see if any were being mislabeled when changes were made to the model.
+![two_layers_infer](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/two_layers_infer.PNG?raw=true "two_layers_infer")
 
 
 1d. [Video Link](https://youtu.be/60-puL3R1no)
