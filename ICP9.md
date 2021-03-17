@@ -47,16 +47,21 @@ and labeled the image with its test label and the model prediction:
 Additionally I created a plot of twenty of the test images to see if any were being mislabeled when changes were made to the model.
 ![two_layers_infer](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/two_layers_infer.PNG?raw=true "two_layers_infer")
 
-1b3. Next we were to add hidden lays and change our activation functions to see how it would affect our model. I got different results based on how many layers and which activations I used. Some setups overfitted quickly and others increased loss. After experimentation I found a setup that slightly reduced loss. 
+1b3. Next we were to add hidden lays and change our activation functions to see how it would affect our model. I got different results based on how many layers and which activations I used. Some setups overfitted quickly and others increased loss. After experimentation I found a setup that slightly reduced loss but started overfitting after 3 epochs.
 
 1c3. ![more_layers_sigmoid_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/more_layers_sigmoid_output.PNG?raw=true "more_layers_sigmoid_output")
  ![more_layers_accuracyplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/more_layers_accuracyplot.PNG?raw=true "more_layers_accuracyplot")
  ![more_layers_lossplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/more_layers_lossplot.PNG?raw=true "more_layers_lossplot")
 
+1b4. Finally we were to run the same code without scaling the images and check the performance. Not surprisingly, this increased our loss.
 
-1d. [Video Link](https://youtu.be/60-puL3R1no)
+ ![unscaled_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/unscaled_output.PNG?raw=true "unscaled_output")
+ ![unscaled_lossplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/unscaled_lossplot.PNG?raw=true "unscaled_lossplot")
+ ![unscaled_accplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/unscaled_accplot.PNG?raw=true "unscaled_accplot")
 
-1e. This problem taught me the difference between predicted model accuracy and actual model accuracy using a validation set. Hidden layers must be assigned appropriately to the given data set to actually improve the neural net performance. As shown in previous assignments, data must be scaled appropriately for results to be meaningful due to correct feature weighting. 
+1d. [Video Link]().
+
+1e. In this assignment I mainly learned more about about the plot function because of my work with validation on the previous assignment. I do feel like the slides gave an in depth explanation of neural networks - it was very insightful. I didn't face any challenges in completing the assingment.
 ***
 
 
