@@ -8,6 +8,12 @@ b. Our objective was to train a neural network against a handwriting dataset for
 
 ---
 
+Problem 1 Python Code:
+
+![icp9_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/icp9_code1.PNG?raw=true "icp9_code1")
+![icp9_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/icp9_code2.PNG?raw=true "icp9_code2")
+
+
 1b. The first objective was to train a neural network on the diabetes dataset and change the amount of Deep Layers to see how accuracy was affected.
 
 1c. Implementation: To start I separated the dataset into a response variable and feature set (the code from the slides had to be modified as it yielded errors). Running the dataset without scaling yielded odd validation results, so I also scaled the dataset using sklearn StandardScaler. 
@@ -40,10 +46,7 @@ This resulted in the following output:
 
 The plots show that with more dense hidden layers, the model is overfitting much sooner (around 5 epochs) and we actually have a decrease in validation accuracy. Model accuracy increases but this is really just a result of overfitting. With enough layers and epochs, our accuracy would rise to 100% but this would just be fitting noise. At the inflection point, we have around the same accuracy as we did with fewer layers. 
 
-Problem 1 Python Code:
 
-![8_1_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_code1.PNG?raw=true "8_1_code1")
-![8_1_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP8/images/8_1_code2.PNG?raw=true "8_1_code2")
 
 ***
 1d. [Video Link](https://youtu.be/60-puL3R1no)
