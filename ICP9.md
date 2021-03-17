@@ -17,9 +17,11 @@ Problem 1 Python Code:
 1b1. The first objective was to plot accuracy and loss of our training and validation data. I did this in the same way as in the previous assignment, using history.keys. 
 
 1c1. Implementation: After fitting our data with a validation set:
-'''python
+
+```python
 history = model.fit(train_data, train_labels_one_hot, batch_size=256, epochs=8, verbose=2, validation_data=(test_data, test_labels_one_hot))
-'''
+```
+
 , I printed the history keys to find out what keys to plot (history.hisotry.keys()). This resulted it 'accuracy', 'val_accuracy', 'loss', and 'val_loss'. I used these keys to then plot the training and validation loss and accuracy per epoch in two plots.
 
 ![icp9_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/icp9_code2.PNG?raw=true "icp9_code2")
