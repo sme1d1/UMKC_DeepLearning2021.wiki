@@ -1,10 +1,10 @@
 Scott McElfresh
 
-# Basics in Keras
+# DeepLearning_Lesson3 : Word Embedding
 
-a. In this lesson we learned about the composition of neural networks. We discussed their structure and how weights are changed through backpropagation with cost and loss functions. We looked at Gradient Descent: one method of optimization for neural networks. Additionally we looked a activation functions in the network and their uses. 
+a. In this lesson we learned about the word embedding for natural language processing. Deep learning algorithms can't process raw text or strings, so they must be converted into a form that can be understood, namely a numerical representation. This can be done in a number of ways but there are two main categories: Frequency Based and Prediction based word encoding. Frequency based methods like TF-IDF (term frequency-inverse document frequency) compute scores for word relevance by the number of times they appear in a document and by how frequently they appear in other documents. Prediction based methods like word2vec look at a word relative to its neighboring words or vice versa to determine how words relate and generate a vector to represent the word. Ideas (gender, status, etc.) can be encoded into vector direction changes to create a mapping of how words relate to each other. Additionally, the lecture discussed overfitting of models.
 
-b. Our objective was to train a neural network against a handwriting dataset for digits. We were to plot the loss and and accuracy of the training and validation data and plot an image with the model's prediction of it. Additionally, we were to adjust layer counts, activation functions, and data scaling to see how it would affect the model's performance.
+b. Our objective was to correct three errors in a program for sentiment analysis of a labeled IMDB dataset. Then we were to add layers to see how accuracy was affected. Finally we were to apply the program to a different data set **** EDIT THIS - how do we apply this to an unlabeled dataset *****
 
 ---
 
