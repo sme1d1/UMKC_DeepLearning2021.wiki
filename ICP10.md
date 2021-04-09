@@ -14,17 +14,37 @@ Problem 1 Python Code:
 ![icp10_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_code2.JPG?raw=true "icp9_code2")
 
 
-1b1. The first objective was to plot accuracy and loss of our training and validation data. I did this in the same way as in the previous assignment, using history.keys. 
-
-1c1. Implementation: After fitting our data with a validation set:
+1b1. The first objective was to correct the inaccuracies in our given source code. The first correction was made to the input_dim in: 
 
 ```python
-history = model.fit(train_data, train_labels_one_hot, batch_size=256, epochs=8, verbose=2, validation_data=(test_data, test_labels_one_hot))
+model.add(layers.Dense(300, input_dim=(training_set_shape[1]), activation='relu'))
+```
+I set this to training_set_shape[1] which I defined and then checked the value of:
+
+```python
+X_train, X_test, y_train, y_test = train_test_split(sentences, y, test_size=0.25, random_state=1000)
+training_set_shape = X_train.shape
+print(training_set_shape)  # find our input dimension 
+```
+This game me samples and our number of words [*, V] (75000, 2000). This also matches 
+
+```python
+tokenizer = Tokenizer(num_words=2000)
 ```
 
-, I printed the history keys to find out what keys to plot (history.hisotry.keys()). This resulted it 'accuracy', 'val_accuracy', 'loss', and 'val_loss'. I used these keys to then plot the training and validation loss and accuracy per epoch in two plots.
+The next change was made to: 
+```python
+model.add(layers.Dense(60000, activation='softmax'))
+```
+The matrix size was calculated as [N x V] where N is the number of dimensions we represent our word in (300) and V our number of words (2000). 300 x 2000 = 60000. 
 
-![icp9_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/icp9_code2.PNG?raw=true "icp9_code2")
+Finally the activation was changed to softmax. It is appropriate because softmax gives us probabilities per label which corresponds to how we're classifying our text input. 
+
+
+1c1. Implementation: 
+![icp10_acc150](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc150.JPG?raw=true "icp10_acc150")
+![icp10_acc5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc5.PNG?raw=true "icp10_acc5")
+![icp10_loss5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_loss5.PNG?raw=true "icp10_loss5")
 
 Output: The plots shows our validation accuracy to be around 97.6% with no overfitting occurring (overfitting eventually happens with more than 8 epoch with my network setup, shown by an inflection point validation loss rising while training data continues to fall).
 
