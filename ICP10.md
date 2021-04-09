@@ -99,7 +99,7 @@ Output:
 This resulted in a decent accuracy of around 71% as seen in the output plots.
 
 ![icp10_3acc](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3acc.png?raw=true "icp10_3acc")
-![icp10_3loss2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3loss2.png?raw=true "icp10_3loss2")
+![icp10_3loss](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3loss.png?raw=true "icp10_3loss")
 ![icp10_3_out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_out.JPG?raw=true "icp10_3_out")
 
 
