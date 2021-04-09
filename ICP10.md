@@ -4,8 +4,7 @@ Scott McElfresh
 
 a. In this lesson we learned about the word embedding for natural language processing. Deep learning algorithms can't process raw text or strings, so they must be converted into a form that can be understood, namely a numerical representation. This can be done in a number of ways but there are two main categories: Frequency Based and Prediction based word encoding. Frequency based methods like TF-IDF (term frequency-inverse document frequency) compute scores for word relevance by the number of times they appear in a document and by how frequently they appear in other documents. Prediction based methods like word2vec look at a word relative to its neighboring words or vice versa to determine how words relate and generate a vector to represent the word. Ideas (gender, status, etc.) can be encoded into vector direction changes to create a mapping of how words relate to each other. Additionally, the lecture discussed overfitting of models.
 
-b. Our objective was to correct three errors in a program for sentiment analysis of a labeled IMDB dataset. Then we were to add layers to see how accuracy was affected. Finally we were to apply the program to a different data set **** EDIT THIS - how do we apply this to an unlabeled dataset *****
-
+b. Our objective was to correct three errors in a program for sentiment analysis of a labeled IMDB dataset. Then we were to add layers to see how accuracy was affected. Finally we were to categorize a 20_newgroup dataset with our program.
 ---
 
 Problem 1 Python Code:
@@ -41,45 +40,40 @@ The matrix size was calculated as [N x V] where N is the number of dimensions we
 Finally the activation was changed to softmax. It is appropriate because softmax gives us probabilities per label which corresponds to how we're classifying our text input. 
 
 
-1c1. Implementation: 
-
-
 Output: The plots shows our validation accuracy to be around 51% with the model starting to overfit after 2 epochs. I tried to reduce the overfitting by employing dropout on the layers, but this yielded minimal success. This accuracy isn't much better than a coin toss so the model needs improvement.
 
-![icp10_acc150](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc150.JPG?raw=true "icp10_acc150")
+![icp10_acc](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc.JPG?raw=true "icp10_acc150")
 ![icp10_acc5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc5.png?raw=true "icp10_acc5")
 ![icp10_loss5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_loss5.png?raw=true "icp10_loss5")
 
 
-1b2. Our next objective was to plot an image and do inferencing to check what the model would predict the image to be.
+1b2. Our next objective was to test to see if adding hidden layers would improve accuracy. I tried a multiple of differently sized layers but none seemed to improve accuracy.
 
-1c2. To implement this I created a plot using matplotlib.pysplot.imshow. For inference, I used: 
+1c2. Implementation:
 
 ```python
-infer = str(np.argmax(model.predict(test_data[0].reshape(1, 784))))
+model.add(layers.Dense(300, input_dim=(training_set_shape[1]), activation='relu'))
+model.add(Dropout(0.2))  # trying to remove some over-fitting on model
+model.add(layers.Dense(600, activation='relu'))
+model.add(Dropout(0.2))
 ```
-and labeled the image with its test label and the model prediction:
 
-![single](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/single.PNG?raw=true "single")
+Output:
+![icp10_acc150](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc150.JPG?raw=true "icp10_acc150")
+![icp10_acc600](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc600.JPG?raw=true "icp10_acc600")
 
-Additionally I created a plot of twenty of the test images to see if any were being mislabeled when changes were made to the model.
-![two_layers_infer](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/two_layers_infer.PNG?raw=true "two_layers_infer")
+1b3. Finally we were to categorize a dataset from 20_newsgroups with our program.
 
-1b3. Next we were to add hidden lays and change our activation functions to see how it would affect our model. I got different results based on how many layers and which activations I used. Some setups overfitted quickly and others increased loss. After experimentation I found a setup that slightly reduced loss but started overfitting after 3 epochs.
+Python Code:
 
-1c3. ![more_layers_sigmoid_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/more_layers_sigmoid_output.PNG?raw=true "more_layers_sigmoid_output")
- ![more_layers_accuracyplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/more_layers_accuracyplot.PNG?raw=true "more_layers_accuracyplot")
- ![more_layers_lossplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/more_layers_lossplot.PNG?raw=true "more_layers_lossplot")
+![icp10_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_code1.JPG?raw=true "icp10_3_code1")
+![icp10_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_code2.JPG?raw=true "icp10_3_code2")
 
-1b4. Finally we were to run the same code without scaling the images and check the performance. Not surprisingly, this increased our loss.
-
- ![unscaled_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/unscaled_output.PNG?raw=true "unscaled_output")
- ![unscaled_lossplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/unscaled_lossplot.PNG?raw=true "unscaled_lossplot")
- ![unscaled_accplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/unscaled_accplot.PNG?raw=true "unscaled_accplot")
+1c3. 
 
 1d. [Video Link](https://youtu.be/WSkU3Te5exw).
 
-1e. In this assignment I mainly learned more about about the plot function because of my work with validation on the previous assignment. I do feel like the slides gave an in depth explanation of neural networks - it was very insightful. I didn't face any challenges in completing the assingment.
+1e. 
 ***
 
 
