@@ -103,7 +103,7 @@ This resulted in a decent accuracy of around 71% as seen in the output plots.
 ![icp10_3_out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_out.JPG?raw=true "icp10_3_out")
 
 
-1d. [Video Link](https://youtu.be/).
+1d. [Video Link](https://youtu.be/wMRsobHrBb0).
 
 1e. In this assignment I learned more about the different activation functions and why sparse_categorical_crossentropy was preferential for this model. 
 Additionally I feel like I understand more about natural language processing. The only main challenge I had was figuring out how to apply the code to the newsgroup dataset but once I knew the objective, it was much easier.
