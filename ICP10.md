@@ -10,8 +10,8 @@ b. Our objective was to correct three errors in a program for sentiment analysis
 
 Problem 1 Python Code:
 
-![icp10_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_code1.PNG?raw=true "icp9_code1")
-![icp10_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_code2.PNG?raw=true "icp9_code2")
+![icp10_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_code1.JPG?raw=true "icp9_code1")
+![icp10_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_code2.JPG?raw=true "icp9_code2")
 
 
 1b1. The first objective was to plot accuracy and loss of our training and validation data. I did this in the same way as in the previous assignment, using history.keys. 
