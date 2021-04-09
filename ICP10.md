@@ -66,8 +66,8 @@ Output:
 
 Python Code:
 
-![icp10_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_code1.JPG?raw=true "icp10_3_code1")
-![icp10_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_code2.JPG?raw=true "icp10_3_code2")
+![icp10_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_code1.PNG?raw=true "icp10_3_code1")
+![icp10_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_code2.PNG?raw=true "icp10_3_code2")
 
 1c3. 
 
