@@ -42,16 +42,14 @@ Finally the activation was changed to softmax. It is appropriate because softmax
 
 
 1c1. Implementation: 
+
+
+Output: The plots shows our validation accuracy to be around 51% with the model starting to overfit after 2 epochs. I tried to reduce the overfitting by employing dropout on the layers, but this yielded minimal success. This accuracy isn't much better than a coin toss so the model needs improvement.
+
 ![icp10_acc150](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc150.JPG?raw=true "icp10_acc150")
-![icp10_acc5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc5.PNG?raw=true "icp10_acc5")
-![icp10_loss5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_loss5.PNG?raw=true "icp10_loss5")
+![icp10_acc5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc5.png?raw=true "icp10_acc5")
+![icp10_loss5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_loss5.png?raw=true "icp10_loss5")
 
-Output: The plots shows our validation accuracy to be around 97.6% with no overfitting occurring (overfitting eventually happens with more than 8 epoch with my network setup, shown by an inflection point validation loss rising while training data continues to fall).
-
-![two_layers_lossplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/two_layers_lossplot.PNG?raw=true "two_layers_lossplot")
-![two_layers_accplot](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/two_layers_accplot.PNG?raw=true "two_layers_accplot")
-![two_layers_relu_output](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP9/images/two_layers_relu_output.PNG?raw=true "two_layers_relu_output")
-***
 
 1b2. Our next objective was to plot an image and do inferencing to check what the model would predict the image to be.
 
