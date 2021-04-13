@@ -63,14 +63,14 @@ plt.show()
 
 ```
 
-Output: 
+Output: The model starts overfitting around 10 epochs and at 9 epochs the validation accuracy is at 68%. The image predictions correctly categorize 5 out of 6 of the images on this run (on previous runs the percentage was closer to the validation accuracy). Image 3 (ship: 8) seems to be difficult for the model to categorize - it tends towards classifying it as a plane (Label 0). 
 
 ![icp11_out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_out.PNG?raw=true "icp11_out1")
 ![icp11_acc1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_acc.png?raw=true "icp11_acc1")
 ![icp11_loss1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_loss.png?raw=true "icp11_loss1")
 ![icp11_pics1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_pics.png?raw=true "icp11_pics1")
 
-1b2. Our next objective 
+1b2. Our next objective was to add the alter the model with the specified layers and see how accuracy changed.
 
 1c2. Implementation:
 
@@ -79,10 +79,40 @@ Output:
 ![icp11_code3b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_code3.PNG?raw=true "icp11code3b")
 
 ```python
-..
+model = Sequential()
+model.add(
+    Conv2D(32, (3, 3), input_shape=X_train.shape[1:], padding='same', activation='relu', kernel_constraint=maxnorm(3)))
+model.add(Dropout(0.2))
+
+model.add(Conv2D(32, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
+model.add(MaxPooling2D(pool_size=(2, 2), data_format='channels_last'))
+
+model.add(Conv2D(64, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
+model.add(Dropout(0.2))
+
+model.add(Conv2D(64, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
+model.add(MaxPooling2D(pool_size=(2, 2), data_format='channels_last'))
+
+model.add(Conv2D(128, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
+model.add(Dropout(0.2))
+
+model.add(Conv2D(128, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
+model.add(MaxPooling2D(pool_size=(2, 2), data_format='channels_last'))
+
+model.add(Flatten())
+model.add(Dropout(0.2))
+
+model.add(Dense(1024, activation='relu', kernel_constraint=maxnorm(3)))
+model.add(Dropout(0.2))
+
+model.add(Dense(512, activation='relu', kernel_constraint=maxnorm(3)))
+model.add(Dropout(0.2))
+
+model.add(Dense(num_classes, activation='softmax'))
 ```
 
-Output:
+Output: The added layers improved both accuracy and overfitting. The model doesn't start to overfit until after 20 epochs (displayed is ran to 20 epochs) and accuracy increases to 77.63%. In this run, one image gets incorrectly categorized again (image 5: frog gets labeled as 4: deer). While the prediction accuracy for the small sample of images remains the same, on a larger sample, we would get closer to the model accuracy. 
+
 ![icp11_out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_out.PNG?raw=true "icp11_out2")
 ![icp11_acc2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_acc.png?raw=true "icp11_acc2")
 ![icp11_loss2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_loss.png?raw=true "icp11_loss2")
@@ -95,18 +125,33 @@ Python Code:
 ![icp11_bonuscode1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_code.PNG?raw=true "icp11_bonuscode1")
 
 
-1c3. Implementation:
-
+1c3. Implementation: After loading out data set and defining our testing and training set, the model is loaded:
 
 ```python
-
+model = load_model('cifar10_model.h5')
 ```
+![icp11_bonuscode2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_code2.PNG?raw=true "icp11_bonuscode2")
 
 Output:
-This resulted in 
+My first result was in a slightly lower accuracy validation 70.88% ran on one epoch from our saved training weights.
 
 ![bonus_out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_out.PNG?raw=true "bonus_out")
 ![bonus_pics](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_pics.png?raw=true "bonus_pics")
+
+ I was sure that the accuracy should be the same as the saved model so I looked up the issue and found how to correct it through an addition to the code (the issue was caused from the seed values).
+
+
+```python
+seed(7)# keras seed fixing
+import tensorflow as tf
+tf.random.set_seed(7)
+
+```
+
+I ran my full model again and saved it, getting an validation accuracy of 78.12% The saved model returned the same accuracy.
+
+![bonus_out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_out2.png?raw=true "bonus_out2")
+![bonus_pics2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_pics2.png?raw=true "bonus_pics")
 
 
 1d. [Video Link](https://youtu.be/).
