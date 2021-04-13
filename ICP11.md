@@ -154,7 +154,7 @@ I ran my full model again and saved it, getting an validation accuracy of 78.12%
 ![bonus_pics2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_pics2.png?raw=true "bonus_pics")
 
 
-1d. [Video Link](https://youtu.be/).
+1d. [Video Link](https://youtu.be/gEhEWsz5PqA).
 
 1e. This assignment was excellent. I learned how to effectively save and load models (presented in a previous lecture but I hadn't applied it yet). I also learned more about the composition of convolutional networks - this is especially helpful because it applies directly to my group project. The only major challenge with the assignment was that the source code wasn't functional to begin with (I think it was setup for a GPU). 
 ***
