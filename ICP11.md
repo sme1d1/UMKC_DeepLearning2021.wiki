@@ -25,10 +25,10 @@ Problem 1 Python Code:
 
 Output: 
 
-![icp11_out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/1_out.PNG?raw=true "icp11_out1")
-![icp11_acc1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/1_acc.png?raw=true "icp11_acc1")
-![icp11_loss1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/1_loss.png?raw=true "icp11_loss1")
-![icp11_pics1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/1_pics.png?raw=true "icp11_pics1")
+![icp11_out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_out.PNG?raw=true "icp11_out1")
+![icp11_acc1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_acc.png?raw=true "icp11_acc1")
+![icp11_loss1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_loss.png?raw=true "icp11_loss1")
+![icp11_pics1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_pics.png?raw=true "icp11_pics1")
 
 1b2. Our next objective 
 
