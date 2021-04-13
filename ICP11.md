@@ -150,7 +150,7 @@ tf.random.set_seed(7)
 
 I ran my full model again and saved it, getting an validation accuracy of 78.12% The saved model returned the same accuracy.
 
-![bonus_out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_out2.png?raw=true "bonus_out2")
+![bonus_out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_out2.PNG?raw=true "bonus_out2")
 ![bonus_pics2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_pics2.png?raw=true "bonus_pics")
 
 
