@@ -1,6 +1,7 @@
 Scott McElfresh
 
-# DeepLearning_Lesson4  : Image Classification with CNN  - ICP 11
+# DeepLearning_Lesson4  : Image Classification with CNN
+# ICP 11
 
 a. In this lesson we learned about the word embedding for natural language processing. Deep learning algorithms can't process raw text or strings, so they must be converted into a form that can be understood, namely a numerical representation. This can be done in a number of ways but there are two main categories: Frequency Based and Prediction based word encoding. Frequency based methods like TF-IDF (term frequency-inverse document frequency) compute scores for word relevance by the number of times they appear in a document and by how frequently they appear in other documents. Prediction based methods like word2vec look at a word relative to its neighboring words or vice versa to determine how words relate and generate a vector to represent the word. Ideas (gender, status, etc.) can be encoded into vector direction changes to create a mapping of how words relate to each other. Additionally, the lecture discussed overfitting of models.
 
