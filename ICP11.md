@@ -2,7 +2,7 @@ Scott McElfresh ICP 11
 
 # DeepLearning_Lesson4  : Image Classification with CNN
 
-a. In this lesson we learned about 
+a. In this lesson we learned about the composition of Convolutional Neural Networks, padding, striding, the convolution of colored images, pooling methods, and how to apply the techniques to image classification. 
 
 b. Our objective was to make changes to the source code provided and see how performance changed from adding different layers. Then we were to display predictions for the first four images (I created a plot of the first six) and verify if the model predictions were accurate. Additionally we were to visualize loss and accuracy using the history object. Finally were to create our modified program but used the saved model, for the bonus question.
 
@@ -156,7 +156,7 @@ I ran my full model again and saved it, getting an validation accuracy of 78.12%
 
 1d. [Video Link](https://youtu.be/).
 
-1e. In this assignment I learned 
+1e. This assignment was excellent. I learned how to effectively save and load models (presented in a previous lecture but I hadn't applied it yet). I also learned more about the composition of convolutional networks - this is especially helpful because it applies directly to my group project. The only major challenge with the assignment was that the source code wasn't functional to begin with (I think it was setup for a GPU). 
 ***
 
 
