@@ -34,58 +34,44 @@ Output:
 
 1c2. Implementation:
 
+![icp11_code1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_code1.PNG?raw=true "icp11_code1b")
+![icp11_code2b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_code2.PNG?raw=true "icp11code2b")
+![icp11_code3b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_code3.PNG?raw=true "icp11code3b")
+
 ```python
 ..
 ```
 
 Output:
-![icp10_acc150](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc150.JPG?raw=true "icp10_acc150")
-![icp10_acc600](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc600.JPG?raw=true "icp10_acc600")
+![icp11_out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_out.PNG?raw=true "icp11_out2")
+![icp11_acc2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_acc.png?raw=true "icp11_acc2")
+![icp11_loss2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_loss.png?raw=true "icp11_loss2")
+![icp11_pics2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_pics.png?raw=true "icp11_pics2")
 
-1b3. Finally we were to categorize a dataset from 20_newsgroups with our program.
+1b3. Bonus
 
 Python Code:
 
-![icp10_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_code1.PNG?raw=true "icp10_3_code1")
-![icp10_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_code2.PNG?raw=true "icp10_3_code2")
+![icp11_bonuscode1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_code.PNG?raw=true "icp11_bonuscode1")
+
 
 1c3. Implementation:
 To apply the code to the new dataset, I loaded several newsgroup categories into a dataset and extracted the labels.
 
 ```python
-newsgroups = fetch_20newsgroups(shuffle=True)
-categories = ('sci.med', 'sci.space', 'alt.atheism', 'talk.religion.misc',
-              'talk.politics.misc', 'soc.religion.christian')
-remove = ('headers', 'footers', 'quotes')
-train_data = fetch_20newsgroups(subset='train', categories=categories,
-                                remove=remove, return_X_y=True)
 
-test_data = fetch_20newsgroups(subset='test', categories=categories,
-                               shuffle=True, random_state=42)
-
-# print(train_data[0])
-# print(train_data[1])
-sentences = train_data[0]  # return_X_y gives us data and target
-y = train_data[1]
-```
-
-Apart from the dataset change, the only difference in code was that I used a smaller batch size due to the smaller amount of training data.
-```python
-history = model.fit(X_train, y_train, epochs=15, verbose=True, validation_data=(X_test, y_test), batch_size=64)
 ```
 
 Output:
-This resulted in a decent accuracy of around 71% as seen in the output plots.
+This resulted in 
 
-![icp10_3acc](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3acc.png?raw=true "icp10_3acc")
-![icp10_3loss](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3loss.png?raw=true "icp10_3loss")
-![icp10_3_out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_3_out.JPG?raw=true "icp10_3_out")
+![bonus_out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_out.PNG?raw=true "bonus_out")
+![bonus_pics](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/bonus_pics.png?raw=true "bonus_pics")
 
 
-1d. [Video Link](https://youtu.be/wMRsobHrBb0).
+1d. [Video Link](https://youtu.be/).
 
-1e. In this assignment I learned more about the different activation functions and why sparse_categorical_crossentropy was preferential for this model. 
-Additionally I feel like I understand more about natural language processing. The only main challenge I had was figuring out how to apply the code to the newsgroup dataset but once I knew the objective, it was much easier.
+1e. In this assignment I learned 
 ***
 
 
