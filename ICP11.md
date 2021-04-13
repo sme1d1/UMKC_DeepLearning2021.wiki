@@ -17,47 +17,25 @@ Problem 1 Python Code:
 
 1b1. The first objective was to 
 
-```python
-model.add(layers.Dense(300, input_dim=(training_set_shape[1]), activation='relu'))
-```
-I set this to training_set_shape[1] which I defined and then checked the value of:
+1c1. Implementation:
 
 ```python
-X_train, X_test, y_train, y_test = train_test_split(sentences, y, test_size=0.25, random_state=1000)
-training_set_shape = X_train.shape
-print(training_set_shape)  # find our input dimension 
-```
-This game me samples and our number of words [*, V] (75000, 2000). This also matches 
+..
+``
 
-```python
-tokenizer = Tokenizer(num_words=2000)
-```
+Output: 
 
-The next change was made to: 
-```python
-model.add(layers.Dense(60000, activation='softmax'))
-```
-The matrix size was calculated as [N x V] where N is the number of dimensions we represent our word in (300) and V our number of words (2000). 300 x 2000 = 60000. 
+![icp11_out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/1_out.PNG?raw=true "icp11_out1")
+![icp11_acc1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/1_acc.png?raw=true "icp11_acc1")
+![icp11_loss1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/1_loss.png?raw=true "icp11_loss1")
+![icp11_pics1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/1_pics.png?raw=true "icp11_pics1")
 
-Finally the activation was changed to softmax. It is appropriate because softmax gives us probabilities per label which corresponds to how we're classifying our text input. 
-
-
-Output: The plots shows our validation accuracy to be around 51% with the model starting to overfit after 2 epochs. I tried to reduce the overfitting by employing dropout on the layers, but this yielded minimal success. This accuracy isn't much better than a coin toss so the model needs improvement.
-
-![icp10_acc](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc.JPG?raw=true "icp10_acc150")
-![icp10_acc5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_acc5.png?raw=true "icp10_acc5")
-![icp10_loss5](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP10/images/icp10_loss5.png?raw=true "icp10_loss5")
-
-
-1b2. Our next objective was to test to see if adding hidden layers would improve accuracy. I tried a multiple of differently sized layers but none seemed to improve accuracy.
+1b2. Our next objective 
 
 1c2. Implementation:
 
 ```python
-model.add(layers.Dense(300, input_dim=(training_set_shape[1]), activation='relu'))
-model.add(Dropout(0.2))  # trying to remove some over-fitting on model
-model.add(layers.Dense(600, activation='relu'))
-model.add(Dropout(0.2))
+..
 ```
 
 Output:
