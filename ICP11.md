@@ -11,8 +11,8 @@ b. Our objective was to
 
 Problem 1 Python Code:
 
-![icp11_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_code1.png?raw=true "icp11_code1")
-![icp11_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_code2.png?raw=true "icp11code2")
+![icp11_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_code1.PNG?raw=true "icp11_code1")
+![icp11_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_code2.PNG?raw=true "icp11code2")
 
 
 1b1. The first objective was to 
