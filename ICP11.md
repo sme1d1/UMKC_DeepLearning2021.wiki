@@ -21,7 +21,7 @@ Problem 1 Python Code:
 
 ```python
 ..
-``
+```
 
 Output: 
 
