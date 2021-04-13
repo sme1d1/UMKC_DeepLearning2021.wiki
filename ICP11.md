@@ -56,7 +56,7 @@ Python Code:
 
 
 1c3. Implementation:
-To apply the code to the new dataset, I loaded several newsgroup categories into a dataset and extracted the labels.
+
 
 ```python
 
