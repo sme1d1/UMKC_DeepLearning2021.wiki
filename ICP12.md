@@ -8,7 +8,7 @@ b. Our objective was to run source code on a political twitter data set to predi
 
 ---
 
-Sentiment Detection Python Code:
+## Sentiment Detection Python Code:
 
 ![icp12_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_code1.PNG?raw=true "sent_code1")
 ![icp12_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_code2.PNG?raw=true "sent_code2")
@@ -21,11 +21,11 @@ Sentiment Detection Python Code:
 
 ```python
 
-# Regex 
+## Regex 
 data['text'] = data['text'].apply((lambda x: re.sub('\S*@\S*\s?', '', x)))
 data['text'] = data['text'].apply((lambda x: re.sub('\s+', ' ', x)))
 
-# Check data set composition
+## Check data set composition
 print("Number of positive samples: ")
 print(data[data['sentiment'] == 'Positive'].size)
 print("Number of neutral samples: ")
@@ -33,13 +33,13 @@ print(data[data['sentiment'] == 'Neutral'].size)
 print("Number of neutral samples: ")
 print(data[data['sentiment'] == 'Negative'].size)
 
-# Saving the model
+## Saving the model
 model.save('ICP12_model.h5')
 
-# Loading the model
+## Loading the model
 model = load_model('ICP12_model.h5')
 
-# Sentiment analysis on new input
+## Sentiment analysis on new input
 
 newtext = ['Everything is awesome']
 # newtext = ['A circle is round']
@@ -65,11 +65,11 @@ Output: The model ended up with a validation accuracy of around 70% and the mode
 
 ![out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/out.PNG?raw=true "out")
 
-### Positive Input
+## Positive Input
 ![sent_out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_out1.PNG?raw=true "sent_out1")
-### Negative Input
+## Negative Input
 ![sent_out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_out2.PNG?raw=true "sent_out2")
-### Neutral Input
+## Neutral Input
 The neutral input resulted in a negative categorization. I think this is both due in large part to the model's accuracy (around 70%) but also the heavily imbalanced dataset: 16986 negative samples vs 6284 neutral samples. Neutral statements seem like they would be harder to categorize because whereas positive and negative statements are polarized, neutral statements have less specific categorical indicators. 
 
 
@@ -125,7 +125,7 @@ tokenizer.fit_on_texts(data['v2'].values)
 X = tokenizer.texts_to_sequences(data['v2'].values)
 X = pad_sequences(X)
 ```
-Spam prediction Python Code:
+## Spam prediction Python Code:
 
 ![spam_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_code1.PNG?raw=true "spam_code1")
 ![spam_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_code2.PNG?raw=true "spam_code2")
