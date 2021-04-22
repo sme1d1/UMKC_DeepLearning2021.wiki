@@ -152,7 +152,7 @@ Output:
 
 1d. [Video Link](https://youtu.be/).
 
-1e. This assignment was challenging in that the code in the lesson slides for GridSearchCV yielded errors and it took some time searching to come up with a solution that function. I did learn about RNN's so that was helpful. 
+1e. This assignment was challenging and frustrating because once again, code taken directly from the slides yielded errors. Additionally, the reference links largely didn't reflect the material and some were dead links.
 ***
 
 
