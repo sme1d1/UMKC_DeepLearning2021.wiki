@@ -2,16 +2,17 @@
 
 # DeepLearning_Lesson 5  : LSTM
 
-a. In this lesson we learned about the composition of Convolutional Neural Networks, padding, striding, the convolution of colored images, pooling methods, and how to apply the techniques to image classification. 
+a. In this lesson we learned about 
 
-b. Our objective was to make changes to the source code provided and see how performance changed from adding different layers. Then we were to display predictions for the first four images (I created a plot of the first six) and verify if the model predictions were accurate. Additionally we were to visualize loss and accuracy using the history object. Finally were to create our modified program but used the saved model, for the bonus question.
+b. Our objective was to make 
 
 ---
 
 Problem 1 Python Code:
 
-![icp11_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_code1.PNG?raw=true "icp11_code1")
-![icp11_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_code2.PNG?raw=true "icp11code2")
+![icp12_code1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_code1.PNG?raw=true "sent_code1")
+![icp12_code2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_code2.PNG?raw=true "sent_code2")
+![icp12_code3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_code3.PNG?raw=true "sent_code3")
 
 
 1b1. The first objective was to evaluate the performance of our source code program. The source code didn't run as given so I had to make the following modifications. Additionally I added plots for the images with predictions, loss, and accuracy.
