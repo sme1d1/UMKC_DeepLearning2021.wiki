@@ -15,109 +15,42 @@ Problem 1 Python Code:
 ![icp12_code3](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_code3.PNG?raw=true "sent_code3")
 
 
-1b1. The first objective was to evaluate the performance of our source code program. The source code didn't run as given so I had to make the following modifications. Additionally I added plots for the images with predictions, loss, and accuracy.
+1b1. The first objective was to 
 
 1c1. Implementation:
 
 ```python
-K.set_image_dim_ordering('th')
-# was changed to :
-K.set_image_data_format('channels_last')
-
-# and 
-model.add(Conv2D(32, (3, 3), input_shape=(3, 32, 32), padding='same', activation='relu', kernel_constraint=maxnorm(3)))
-# was changed to:
-model.add(
-    Conv2D(32, (3, 3), input_shape=X_train.shape[1:], padding='same', activation='relu', kernel_constraint=maxnorm(3)))
-
-# for plots the following code was added:
-print("Categories: 0: airplane, 1: automobile, 2: bird, 3: cat, 4: deer, 5: dog, 6: frog, 7: horse, 8: ship, 9: truck")
-
-result = np.argmax(model.predict(X_test), axis=-1)  # create array of predicted categories
-
-labelsAndTrainingImages = list(zip(X_test, y_test))
-# plot images and their labels
-
-for index, (image, label) in enumerate(labelsAndTrainingImages[:6]):
-    plt.subplot(2, 3, index + 1)
-    plt.imshow(image, interpolation='nearest')
-    plt.title("Label " + '%i' % result[index])
-
-# Plot accuracy
-plot2 = plt.figure(2)
-plt.plot(history.history['accuracy'])
-plt.plot(history.history['val_accuracy'])
-plt.title('model accuracy')
-plt.ylabel('accuracy')
-plt.xlabel('epoch')
-plt.legend(['train', 'validation'], loc='lower right')
-
-# "Loss Plot"
-plot3 = plt.figure(3)
-plt.plot(history.history['loss'])
-plt.plot(history.history['val_loss'])
-plt.title('model loss')
-plt.ylabel('loss')
-plt.xlabel('epoch')
-plt.legend(['train', 'validation'], loc='upper left')
-plt.show()
 
 ```
 
-Output: The model starts overfitting around 10 epochs and at 9 epochs the validation accuracy is at 68%. The image predictions correctly categorize 5 out of 6 of the images on this run (on previous runs the percentage was closer to the validation accuracy). Image 3 (ship: 8) seems to be difficult for the model to categorize - it tends towards classifying it as a plane (Label 0). 
+Output: The model 
+![out](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/out.PNG?raw=true "out")
+![sent_out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_out1.PNG?raw=true "sent_out1")
+![sent_out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/sent_out2.PNG?raw=true "sent_out2")
 
-![icp11_out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_out.PNG?raw=true "icp11_out1")
-![icp11_acc1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_acc.png?raw=true "icp11_acc1")
-![icp11_loss1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_loss.png?raw=true "icp11_loss1")
-![icp11_pics1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/1_pics.png?raw=true "icp11_pics1")
 
-1b2. Our next objective was to add the alter the model with the specified layers and see how accuracy changed.
+1b2. Our next objective was to 
 
 1c2. Implementation:
 
-![icp11_code1b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_code1.PNG?raw=true "icp11_code1b")
-![icp11_code2b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_code2.PNG?raw=true "icp11code2b")
-![icp11_code3b](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_code3.PNG?raw=true "icp11code3b")
-
 ```python
-model = Sequential()
-model.add(
-    Conv2D(32, (3, 3), input_shape=X_train.shape[1:], padding='same', activation='relu', kernel_constraint=maxnorm(3)))
-model.add(Dropout(0.2))
-
-model.add(Conv2D(32, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
-model.add(MaxPooling2D(pool_size=(2, 2), data_format='channels_last'))
-
-model.add(Conv2D(64, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
-model.add(Dropout(0.2))
-
-model.add(Conv2D(64, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
-model.add(MaxPooling2D(pool_size=(2, 2), data_format='channels_last'))
-
-model.add(Conv2D(128, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
-model.add(Dropout(0.2))
-
-model.add(Conv2D(128, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
-model.add(MaxPooling2D(pool_size=(2, 2), data_format='channels_last'))
-
-model.add(Flatten())
-model.add(Dropout(0.2))
-
-model.add(Dense(1024, activation='relu', kernel_constraint=maxnorm(3)))
-model.add(Dropout(0.2))
-
-model.add(Dense(512, activation='relu', kernel_constraint=maxnorm(3)))
-model.add(Dropout(0.2))
-
-model.add(Dense(num_classes, activation='softmax'))
+model = KerasClassifier(build_fn=createmodel, verbose=0)
+batch_size = [10, 20, 40]
+epochs = [1, 2, 3]
+param_grid = dict(batch_size=batch_size, epochs=epochs)
+grid = GridSearchCV(estimator=model, param_grid=param_grid, n_jobs=-1)
+grid_result = grid.fit(X_train, Y_train)
+# summarize results
+print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))
 ```
 
-Output: The added layers improved both accuracy and overfitting. The model doesn't start to overfit until after 20 epochs (displayed is ran to 20 epochs) and accuracy increases to 77.63%. In this run, one image gets incorrectly categorized again (image 5: frog gets labeled as 4: deer). While the prediction accuracy for the small sample of images remains the same, on a larger sample, we would get closer to the model accuracy. 
+Output: 
 
-![icp11_out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_out.PNG?raw=true "icp11_out2")
-![icp11_acc2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_acc.png?raw=true "icp11_acc2")
-![icp11_loss2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_loss.png?raw=true "icp11_loss2")
-![icp11_pics2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP11/images/2_pics.png?raw=true "icp11_pics2")
+![gridsearchcv](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/gridsearchcv.PNG?raw=true "gridsearchcv")
+![source_acc2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/source_acc2.PNG?raw=true "source_acc2")
+![source_loss2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/source_loss2.PNG?raw=true "source_loss2")
+
+
 
 1b3. Bonus
 
