@@ -133,26 +133,26 @@ X = pad_sequences(X)
 
 
 Output: 
-## Gridsearch CV on spam code
+## GridsearchCV on spam code
 ![gridsearchcv](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/gridsearchcv_spam.PNG?raw=true "gridsearchcv")
 
 ## Checking spam and non-spam inputs
 ![spam_out1](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_out.PNG?raw=true "spam_out1")
 ![spam_out2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_out2.PNG?raw=true "spam_out1")
 
-## Pre-Gridsearch history
+## Pre-GridsearchCV history
 
 ![spam_acc](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_acc.png?raw=true "spam_acc")
 ![spam_loss](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_loss.png?raw=true "spam_loss")
 
-## Post-Gridsearch history
+## Post-GridSearchCV history
 
 ![spam_acc2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_acc2.png?raw=true "spam_acc2")
 ![spam_loss2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_loss2.png?raw=true "spam_loss2")
 
 1d. [Video Link](https://youtu.be/).
 
-1e. This assignment was
+1e. This assignment was challenging in that the code in the lesson slides for GridSearchCV yielded errors and it took some time searching to come up with a solution that function. I did learn about RNN's so that was helpful. 
 ***
 
 
