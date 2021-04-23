@@ -150,7 +150,7 @@ Output:
 ![spam_acc2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_acc2.png?raw=true "spam_acc2")
 ![spam_loss2](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP12/images/spam_loss2.png?raw=true "spam_loss2")
 
-1d. [Video Link](https://youtu.be/).
+1d. [Video Link](https://youtu.be/UzPxq4xs0-w).
 
 1e. This assignment was challenging and frustrating because once again, code taken directly from the slides yielded errors. Additionally, the reference links largely didn't reflect the material and some were dead links.
 ***
