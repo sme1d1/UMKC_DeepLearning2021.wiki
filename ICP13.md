@@ -21,6 +21,7 @@ I also changed the optimizer on the autoencoder to 'adam' because 'adadelta' had
 ### Program running with 'adadelta' optimizer:
 ![adadelta_compression.png](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP13/images/adadelta_compression.png?raw=true "adadelta_compression.png")
 
+### Implemented changes
 ```python
 hidden_layer1 = Dense(128, activation='relu')(input_img)  # add hidden layer
 encoded = Dense(encoding_dim, activation='relu')(hidden_layer1)
