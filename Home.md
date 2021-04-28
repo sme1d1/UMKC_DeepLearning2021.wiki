@@ -3,6 +3,8 @@
 ## UMKC_DeepLearning2021 wiki!
 
 # ICPs:
+[ICP 13](https://github.com/sme1d1/UMKC_DeepLearning2021/wiki/ICP13)
+
 [ICP 12](https://github.com/sme1d1/UMKC_DeepLearning2021/wiki/ICP12)
 
 [ICP 11](https://github.com/sme1d1/UMKC_DeepLearning2021/wiki/ICP11)
