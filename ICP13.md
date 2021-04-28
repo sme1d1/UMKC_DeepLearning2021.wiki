@@ -123,7 +123,7 @@ I don't understand why we were requested to create an accuracy plot. It doesn't 
 
 ![denoise_accuracy.png](https://github.com/sme1d1/UMKC_DeepLearning2021/blob/master/ICP/ICP13/images/denoise_accuracy.png?raw=true "denoise_accuracy.png")
 
-1d. [Video Link]().
+1d. [Video Link](https://youtu.be/fJq3EM396WI).
 
 1e. This assignment was challenging once again because the code taken directly from the slides yielded errors. The content was interesting though. Additionally, the references were for CNNs instead of information on autoencoders. 
 ***
